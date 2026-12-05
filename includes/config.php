@@ -62,7 +62,7 @@ $categories = [
  * Work tags, in the order the filter buttons appear on the Work page.
  * A project can have any number of these (see content/work/).
  */
-$workTags = ['UX Design', 'Branding', 'Printed Materials', 'Web Design', 'Web Development', 'Digital Design', 'Marketing'];
+$workTags = ['UX Design', 'Branding', 'Printed Materials', 'Web Design', 'Web Development', 'Digital Design'];
 
 /** Escape text before printing it into HTML. Use for anything that isn't hard-coded markup. */
 function e($text)

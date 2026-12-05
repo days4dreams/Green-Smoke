@@ -2,7 +2,7 @@
 title: Staying Season
 client: Staying Season
 year: 2026
-tags: Branding, Web Design, Web Development, Marketing
+tags: Branding, Web Design, Web Development, Digital Design
 summary: Brand identities and booking websites for two homes from home in Northumberland and Newcastle.
 image: /images/work/staying-season.jpg
 image_alt: Winter's Nook and Autumn House websites on a tablet and phone
