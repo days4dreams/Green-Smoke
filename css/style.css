@@ -3978,6 +3978,7 @@ a:hover > .work-card-image {
 .project-image {
     display: block;
     width: 100%;
+    max-width: 100%;
     height: auto;
     background-color: #e6e6e6
 }
@@ -3985,8 +3986,9 @@ a:hover > .work-card-image {
 .project-body > p,
 .project-body > h2,
 .project-body > h3 {
-    max-width: 680px;
-    margin: 56px auto
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 100px 40px 124px
 }
 
 .project-footer {
@@ -3998,7 +4000,7 @@ a:hover > .work-card-image {
         margin-bottom: 12px
     }
     .project-body > p {
-        margin: 36px auto
+        padding: 56px 8px 68px
     }
 }
 
