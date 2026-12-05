@@ -1,4 +1,16 @@
 <?php
+// /work/{project} shows one project's page (.htaccess passes ?slug=...).
+if (isset($_GET['slug'])) {
+    require_once __DIR__ . '/includes/content.php';
+    if ($project = find_project($_GET['slug'])) {
+        require __DIR__ . '/templates/work-project.php';
+    } else {
+        http_response_code(404);
+        require __DIR__ . '/404.php';
+    }
+    return;
+}
+
 $title = 'Work';
 $description = 'Selected branding, print, digital and web design projects by Green Smoke Studio, an independent design studio in Ponteland, Northumberland.';
 $wfPage = '663f662d6aff4cbce581dee9';

@@ -44,6 +44,10 @@ RewriteRule ^sitemap\.xml$ sitemap.php [L]
 RewriteRule ^the-journal/([a-z0-9-]+)/?$ the-journal.php?category=$1 [L,QSA]
 RewriteRule ^the-journal/([a-z0-9-]+)/([a-z0-9-]+)/?$ the-journal.php?category=$1&slug=$2 [L,QSA]
 
+# Work project pages are built by work.php from the files in content/work/,
+# e.g. /work/staying-season
+RewriteRule ^work/([a-z0-9-]+)/?$ work.php?slug=$1 [L,QSA]
+
 # Clean addresses: /work loads work.php, /the-journal/design loads
 # the-journal/design.php. Only applies when that .php file exists.
 RewriteCond %{DOCUMENT_ROOT}/$1.php -f

@@ -154,18 +154,59 @@ function work_projects()
         [$meta, $body] = read_content_file($path, ['tags']);
         $project = $meta + [
             'title' => $slug, 'client' => '', 'year' => '', 'tags' => [], 'summary' => '',
-            'image' => '', 'image_alt' => '', 'link' => '', 'featured' => false, 'draft' => false,
+            'image' => '', 'image_alt' => '', 'link' => '', 'website' => '',
+            'featured' => false, 'draft' => false,
         ];
         if ($project['draft'] === true && !is_local_preview()) {
             continue;
         }
         $project['slug'] = $slug;
+        $project['body'] = $body;
+        // A project with words or images under the second --- line gets its
+        // own page at /work/{slug}, and its card links there. Otherwise the
+        // card links to `link` (e.g. Behance), as before.
+        $project['has_page'] = (trim($body) !== '');
+        $project['behance'] = $project['link'];
+        if ($project['has_page']) {
+            $project['link'] = '/work/' . $slug;
+        }
         $projects[] = $project;
     }
     usort($projects, function ($a, $b) {
         return [$b['featured'] === true, $b['year']] <=> [$a['featured'] === true, $a['year']];
     });
     return $projects;
+}
+
+/** One project with its own page, or null if it doesn't exist (or is a draft on the live site). */
+function find_project($slug)
+{
+    if (!valid_slug($slug)) {
+        return null;
+    }
+    foreach (work_projects() as $project) {
+        if ($project['slug'] === $slug && $project['has_page']) {
+            return $project;
+        }
+    }
+    return null;
+}
+
+/**
+ * A project page's body: Markdown, where each image on a line of its own
+ * becomes a full-width picture with smaller copies for phones (see image_tag).
+ */
+function project_body($text)
+{
+    $html = markdown($text);
+    $first = true;
+    return preg_replace_callback('#<p><img src="([^"]+)" alt="([^"]*)"\s*/?></p>#', function ($m) use (&$first) {
+        $src = html_entity_decode($m[1], ENT_QUOTES, 'UTF-8');
+        $alt = html_entity_decode($m[2], ENT_QUOTES, 'UTF-8');
+        $tag = image_tag($src, $alt, 'project-image', !$first, '(max-width: 1200px) 100vw, 1200px');
+        $first = false;
+        return '<figure class="project-figure">' . $tag . '</figure>';
+    }, $html);
 }
 
 /** "Web Design" -> "web-design", for filter addresses like /work?tag=web-design */
@@ -204,7 +245,7 @@ function nice_date($date)
  * phones when they exist next to the image (e.g. photo-p-500.jpg,
  * photo-p-800.jpg; see dev/make-image-sizes.sh).
  */
-function image_tag($src, $alt, $class = '', $lazy = true)
+function image_tag($src, $alt, $class = '', $lazy = true, $sizes = '(max-width: 479px) 100vw, (max-width: 991px) 50vw, 33vw')
 {
     $file = __DIR__ . '/..' . $src;
     $attrs = ['src' => $src, 'alt' => $alt];
@@ -223,7 +264,7 @@ function image_tag($src, $alt, $class = '', $lazy = true)
         if ($srcset) {
             $srcset[] = "$src {$size[0]}w";
             $attrs['srcset'] = implode(', ', $srcset);
-            $attrs['sizes'] = '(max-width: 479px) 100vw, (max-width: 991px) 50vw, 33vw';
+            $attrs['sizes'] = $sizes;
         }
     }
     if ($lazy) {
