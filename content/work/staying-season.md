@@ -13,7 +13,7 @@ draft: false
 ---
 ![Autumn House and Winter's Nook logos over photos of each home](/images/work/staying-season/01-cover.jpg)
 
-Building a brand from the ground up. We created an identity for this Northumberland-based home-from-home accommodation business, from logo to brand guidelines, and website to digital marketing. [Staying Season](https://stayingseason.com) now has its own dedicated [bookings](https://autumn.stayingseason.com/enquire), social media accounts, [guest guides](https://winter.stayingseason.com/the-guide), blog and more.
+Building a brand from the ground up. We created an identity for this Northumberland-based home-from-home accommodation business, from logo to brand guidelines, and website to digital marketing. [Staying Season](https://stayingseason.com) now has its own dedicated [bookings](https://autumn.stayingseason.com/enquire), social media accounts, [guest guides](https://winter.stayingseason.com/the-guide), blog and more. Its two homes are Autumn House, a stone cottage in Alnwick for holidays and family stays, and Winter's Nook, a one-bedroom flat in Gosforth for longer stays.
 
 ![The Autumn House website on a tablet and the Winter's Nook website on a phone](/images/work/staying-season/02-devices.jpg)
 
