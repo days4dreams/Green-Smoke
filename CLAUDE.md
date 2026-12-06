@@ -15,8 +15,8 @@ content files, text styles, images and publishing.
   Tick items off and add new ones as work is done.
 
 ## Rules
-- **Work on a branch and open a pull request.** Never push to `main`: every
-  change to `main` publishes to the live site automatically
+- **Work on a branch and open a pull request** unless Lauren says to publish
+  straight away. Every change to `main` publishes to the live site automatically
   (.github/workflows/deploy.yml, SFTP to Krystal on port 722).
 - Before suggesting a change: run `bash dev/check.sh` (every page in
   dev/urls.txt must load with no PHP messages), and compare screenshots before
@@ -35,7 +35,9 @@ content files, text styles, images and publishing.
 - Shared page parts: `includes/head.php`, `header.php`, `footer.php`
 - Journal posts and Work projects: `content/journal/`, `content/work/`
   (one Markdown file each; `_template.md` explains the settings)
-- Journal and Work layouts: `templates/`
+- Journal and Work layouts: `templates/` (a Work project with text or images
+  under its second `---` gets its own page at `/work/{slug}` via
+  `templates/work-project.php`; otherwise its card links to `link`, e.g. Behance)
 - URL rules: `.htaccess` (live) and `router.php` (local preview); keep in step
 - Fonts: Open Sans (variable, Light 300 is body text) and Playfair Display,
   both self-hosted in `fonts/`
@@ -43,7 +45,8 @@ content files, text styles, images and publishing.
 ## Decisions made
 - Journal category addresses stay `/the-journal/design`, `/business`, `/studio`
   (plus `/case-studies`); only display names changed.
-- Work cards link out to Behance; on-site project pages are a later option.
+- Work cards link out to Behance, unless the project has its own page (the
+  first was Staying Season, December 2026).
 - Webflow clean-up (scripts, `w-` classes) comes before the design refresh.
 - Brand fonts (Minion Pro, Gill Sans) need Adobe Fonts or web licences; not
   available now.
