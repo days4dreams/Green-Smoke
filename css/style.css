@@ -3939,3 +3939,71 @@ a:hover > .work-card-image {
         grid-template-columns: 1fr
     }
 }
+
+/* Work project page (/work/{project}): facts under the title, then
+   full-width images with short paragraphs between them. */
+.project-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 48px;
+    margin: 30px 0 0
+}
+
+.project-facts dt {
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    opacity: .6;
+    font-size: 12px;
+    line-height: 20px
+}
+
+.project-facts dd {
+    margin: 4px 0 0;
+    font-size: 16px;
+    line-height: 26px
+}
+
+.project-body,
+.project-footer {
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto
+}
+
+.project-figure {
+    margin: 0 0 24px
+}
+
+.project-image {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    background-color: #e6e6e6
+}
+
+.project-body > p,
+.project-body > h2,
+.project-body > h3 {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 100px 40px 124px
+}
+
+.project-footer {
+    padding: 56px 0 100px
+}
+
+@media screen and (max-width: 767px) {
+    .project-figure {
+        margin-bottom: 12px
+    }
+    .project-body > p {
+        padding: 56px 8px 68px
+    }
+}
+
+.project-section {
+    padding-bottom: 100px;
+}

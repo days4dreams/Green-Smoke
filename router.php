@@ -53,6 +53,13 @@ if (preg_match('#^/the-journal/([a-z0-9-]+)(?:/([a-z0-9-]+))?/?$#', $path, $m)) 
     return true;
 }
 
+// Work project pages (same as .htaccess).
+if (preg_match('#^/work/([a-z0-9-]+)/?$#', $path, $m)) {
+    $_GET['slug'] = $m[1];
+    require $root . '/work.php';
+    return true;
+}
+
 // Clean addresses: /work -> work.php, / -> index.php
 $page = ($path === '/') ? 'index' : trim($path, '/');
 if (preg_match('#^[a-z0-9-]+(/[a-z0-9-]+)*$#', $page) && is_file("$root/$page.php")) {

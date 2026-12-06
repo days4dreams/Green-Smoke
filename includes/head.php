@@ -33,8 +33,8 @@ $shareImage = $site['url'] . ($ogImage ?? $site['default_image']);
   <meta name="twitter:title" content="<?= e($fullTitle) ?>">
   <meta name="twitter:description" content="<?= e($description) ?>">
   <meta name="twitter:image" content="<?= e($shareImage) ?>">
-  <link href="/css/webflow.css" rel="stylesheet" type="text/css">
-  <link href="/css/style.css" rel="stylesheet" type="text/css">
+  <link href="/css/webflow.css?v=<?= filemtime(__DIR__ . '/../css/webflow.css') ?>" rel="stylesheet" type="text/css">
+  <link href="/css/style.css?v=<?= filemtime(__DIR__ . '/../css/style.css') ?>" rel="stylesheet" type="text/css">
   <script>!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script>
   <link href="/images/favicon.ico" rel="shortcut icon" type="image/x-icon">
   <link href="/images/webclip.png" rel="apple-touch-icon">
