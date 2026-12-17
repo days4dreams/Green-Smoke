@@ -28,7 +28,7 @@ require __DIR__ . '/../includes/head.php';
     <div class="divider"></div>
     <div class="w-layout-grid blog-detail-grid">
       <div id="w-node-_00dea1f2-65fd-17be-2f0e-ecf423349b0b-e874a22d" class="rich-text-block w-richtext">
-<?= markdown($post['body']) ?>
+<?= article_body($post['body']) ?>
         <div id="w-node-_00dea1f2-65fd-17be-2f0e-ecf423349b49-e874a22d" class="blog-detail-author-wrap">
           <div class="blog-detail-name-wrap">
             <h4>Written by <?= e($post['author']) ?></h4>
