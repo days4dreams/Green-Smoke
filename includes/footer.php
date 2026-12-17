@@ -35,6 +35,7 @@
         <div id="w-node-_935d82e8-2595-13f2-9ea9-75c2ca9e38f4-ca9e38d5" class="footer2-links-wrap">
         <a href="/the-journal" class="footer2-link">The Journal</a>
         <a href="/privacy-policy" class="footer2-link">Privacy Policy</a>
+        <a href="/terms" class="footer2-link">Terms</a>
         </div>
     </div>
     </div>

@@ -3,6 +3,7 @@
 /services
 /contact
 /privacy-policy
+/terms
 /the-journal
 /the-journal/design
 /the-journal/business

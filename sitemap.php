@@ -12,6 +12,7 @@ $pages = [
     '/services',
     '/contact',
     '/privacy-policy',
+    '/terms',
     '/the-journal',
 ];
 foreach (array_keys(journal_categories_in_use()) as $key) {
