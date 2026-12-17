@@ -209,6 +209,20 @@ function project_body($text)
     }, $html);
 }
 
+/**
+ * A Journal post's body: Markdown, where an image on a line of its own is
+ * wrapped in a <figure> instead of a <p>. Paragraphs are faded to 70% for the
+ * soft grey text, so an image left inside one would look washed out.
+ */
+function article_body($text)
+{
+    return preg_replace(
+        '#<p>(<img [^>]+>)</p>#',
+        '<figure class="article-figure">$1</figure>',
+        markdown($text)
+    );
+}
+
 /** "Web Design" -> "web-design", for filter addresses like /work?tag=web-design */
 function tag_slug($tag)
 {

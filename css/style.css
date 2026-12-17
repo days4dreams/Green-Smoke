@@ -4007,3 +4007,16 @@ a:hover > .work-card-image {
 .project-section {
     padding-bottom: 100px;
 }
+
+/* Journal: an image on its own line in a post. Full colour (paragraphs are
+   faded to 70%), with breathing space above and below. */
+.rich-text-block .article-figure {
+    display: block;
+    max-width: 100%; /* overrides the old Webflow 60% figure width */
+    margin: 48px 0;
+}
+
+.article-figure img {
+    display: block;
+    width: 100%;
+}
