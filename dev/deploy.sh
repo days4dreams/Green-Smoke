@@ -70,7 +70,9 @@ lftp_run() { # runs the lftp commands in file $1
 
 # Check the login and folder before doing anything else.
 # The server sometimes refuses a connection for a moment (for example when two
-# publishes run close together), so try up to three times, a minute apart.
+# publishes run close together), so try up to three times, 30 seconds apart.
+# (If this server's address is blocked outright, the workflow's second-try
+# job starts again on a different GitHub server.)
 echo "cd $REMOTE" > "$WORK/check.lftp"
 connected=no
 for attempt in 1 2 3; do
@@ -79,8 +81,8 @@ for attempt in 1 2 3; do
     break
   fi
   if [ "$attempt" -lt 3 ]; then
-    echo "Couldn't connect (attempt $attempt of 3). Trying again in 60 seconds..."
-    sleep 60
+    echo "Couldn't connect (attempt $attempt of 3). Trying again in 30 seconds..."
+    sleep 30
   fi
 done
 if [ "$connected" != yes ]; then
