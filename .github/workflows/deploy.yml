@@ -52,6 +52,12 @@ jobs:
     needs: check
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-24.04
+    # Krystal's firewall refuses some of GitHub's server addresses. If this
+    # upload fails, it doesn't fail the whole run: "Upload to Krystal (second
+    # try)" below starts on a fresh GitHub server (usually a new address).
+    continue-on-error: true
+    outputs:
+      uploaded: ${{ steps.upload.outputs.uploaded }}
     env:
       SFTP_HOST: ${{ secrets.SFTP_HOST }}
       SFTP_USER: ${{ secrets.SFTP_USER }}
@@ -72,4 +78,38 @@ jobs:
       - name: Install lftp
         run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
       - name: Upload changed files
-        run: bash dev/deploy.sh
+        id: upload
+        run: |
+          bash dev/deploy.sh
+          echo "uploaded=yes" >> "$GITHUB_OUTPUT"
+
+  deploy-second-try:
+    name: Upload to Krystal (second try)
+    needs: [check, deploy]
+    # Only runs when the first upload didn't finish.
+    if: always() && github.event_name != 'pull_request' && needs.check.result == 'success' && needs.deploy.outputs.uploaded != 'yes'
+    runs-on: ubuntu-24.04
+    env:
+      SFTP_HOST: ${{ secrets.SFTP_HOST }}
+      SFTP_USER: ${{ secrets.SFTP_USER }}
+      SFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
+      SFTP_KNOWN_HOSTS: ${{ secrets.SFTP_KNOWN_HOSTS }}
+      SFTP_PORT: ${{ vars.SFTP_PORT || '722' }}
+      REMOTE_DIR: ${{ vars.REMOTE_DIR || 'public_html' }}
+      DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+    steps:
+      - name: Stop if the SFTP secrets aren't set up yet
+        if: env.SFTP_HOST == '' || env.SFTP_USER == '' || env.SFTP_PASSWORD == ''
+        run: |
+          echo "::error::The SFTP secrets aren't set up yet, so nothing was uploaded. See README > Publishing."
+          exit 1
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref || github.sha }}
+      - name: Install lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+      - name: Upload changed files
+        id: upload
+        run: |
+          bash dev/deploy.sh
+          echo "uploaded=yes" >> "$GITHUB_OUTPUT"
