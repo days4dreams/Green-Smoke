@@ -4427,3 +4427,42 @@ h3 {
         mask-image: linear-gradient(to bottom, #000 30%, transparent)
     }
 }
+
+/* Homepage hero (round 3): the print-cards photo in place of the smoke,
+   and the two blocks under the headline in light greens with dark text. */
+:root {
+    --sage-light: #c9cfb8;   /* lightest green: a soft tint of Pond Moss */
+}
+
+.hero2-image {
+    background-image: url(../images/home/print-cards.jpg);
+    background-position: 50% 40%
+}
+
+.hero-latest {
+    background-color: var(--pond-moss);
+    color: #18181d
+}
+
+.hero-latest:hover {
+    background-color: #7d8964
+}
+
+.hero-latest h5,
+.hero-latest .text-block-12 {
+    color: #18181d
+}
+
+.button-large.hero3-button {
+    background-color: var(--sage-light);
+    color: #18181d
+}
+
+.button-large.hero3-button:hover {
+    background-color: #b9c0a5
+}
+
+/* Its arrow turns dark to match the text */
+.button-large.hero3-button .button-arrow {
+    filter: brightness(0)
+}
