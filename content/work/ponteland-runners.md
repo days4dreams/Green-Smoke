@@ -9,6 +9,5 @@ image_alt: The Ponteland Runners homepage, with photos of club members
 # Where the card links to until this project has its own page (e.g. Behance)
 link:
 featured: false
-# Placeholder: change to false when the details and cover image are in
-draft: true
+draft: false
 ---

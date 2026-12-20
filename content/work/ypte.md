@@ -9,6 +9,5 @@ image_alt: Pages from the Your Property Tax Expert brand guidelines
 # Where the card links to until this project has its own page (e.g. Behance)
 link:
 featured: false
-# Placeholder: change to false when the details and cover image are in
-draft: true
+draft: false
 ---

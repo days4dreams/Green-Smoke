@@ -9,6 +9,5 @@ image_alt: Pamoja's Shopify homepage design with editing instructions alongside
 # Where the card links to until this project has its own page (e.g. Behance)
 link:
 featured: false
-# Placeholder: change to false when the details and cover image are in
-draft: true
+draft: false
 ---
