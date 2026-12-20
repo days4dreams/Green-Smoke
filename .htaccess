@@ -18,10 +18,6 @@ DirectorySlash Off
 # The 404 page (it sends a real "not found" status).
 ErrorDocument 404 /404.php
 
-# /about has no page yet, so send visitors to the homepage.
-# REMOVE this rule when the About page is published.
-RewriteRule ^about/?$ / [R=301,L]
-
 # Keep private folders private.
 RewriteRule ^(includes|templates|content|dev)(/|$) - [R=404,L]
 

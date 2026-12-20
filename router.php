@@ -28,12 +28,6 @@ if (preg_match('#^/(.+?)\.(html|php)$#', $path, $m) && $path !== '/router.php') 
     return true;
 }
 
-// /about has no page yet, so it goes to the homepage (same as .htaccess).
-if ($path === '/about') {
-    header('Location: /', true, 301);
-    return true;
-}
-
 // Real files (CSS, images, fonts, JS) are served as they are.
 if ($path !== '/' && is_file($root . $path)) {
     return false;

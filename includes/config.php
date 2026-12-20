@@ -21,6 +21,13 @@ $site = [
         // Google Business Profile link that opens the "write a review" box
         'google_review' => 'https://g.page/r/CZaHg_ASB42CEAE/review',
     ],
+    // Rates shown on the Pricing page (pounds). Change them here and the page updates.
+    'rates' => [
+        'hour'     => 45,
+        'day'      => 260,   // up to 7 hours
+        'week'     => 1100,  // up to 30 hours
+        'deposit'  => 30,    // per cent, to get started
+    ],
     // Image shown when a page is shared on social media, unless the page sets its own.
     'default_image'  => '/images/green-field-smoke-p-1600.jpg',
 ];

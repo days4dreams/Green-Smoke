@@ -1,6 +1,6 @@
 <?php
-$title = 'Graphic, web and UX design in Ponteland, Northumberland';
-$description = 'Green Smoke Studio is an independent design studio in Ponteland, Northumberland, offering considered graphic, print, digital, web and user experience design.';
+$title = 'Your helpful designer in Ponteland, Northumberland';
+$description = 'Green Smoke Studio: your own handy designer and developer in Ponteland, Northumberland, for websites, branding, print and digital design.';
 require __DIR__ . '/includes/head.php';
 require_once __DIR__ . '/includes/content.php';
 
@@ -15,8 +15,8 @@ foreach (journal_posts() as $p) {
       <div class="w-layout-grid hero2-grid">
         <div id="w-node-b57a745b-9d24-e8be-e6f9-e49ad3fddd1b-e38d26fc" class="hero2-content">
           <div class="hero-title">
-            <h1>Design that is <span class="text-span">considered</span> as well as <span class="text-span">creative</span>.</h1>
-            <h5>Meet Green Smoke Studio. For print, digital, web and user experience design.</h5>
+            <h1>Your business deserves to look as <span class="text-span">good</span> as it actually is.</h1>
+            <h5>Meet Green Smoke Studio: your own handy designer in Ponteland, for websites, brands, print and digital.</h5>
           </div>
           <a href="<?= $latest ? e($latest['url']) : '/the-journal' ?>" class="hero-latest w-inline-block">
             <div class="hero2-image-collection"></div>
@@ -44,14 +44,14 @@ foreach (journal_posts() as $p) {
     <div class="content-grid">
       <div id="w-node-_63fc4bd2-b787-ab35-1a25-d998b760308c-e38d26fc" class="content16-left-column">
         <div class="content16-headline-wrap">
-          <h6>12 YEARS OF DESIGN EXPERIENCE</h6>
-          <h2>I design and create in a way that looks good and does good.</h2>
+          <h6>Two decades of design experience</h6>
+          <h2>The helpful designer, and <span class="text-span">so much more</span> than just design.</h2>
         </div>
         <a href="/work" data-w-id="63fc4bd2-b787-ab35-1a25-d998b7603093" class="button-small w-inline-block">
           <div class="button-h6">View recent work</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
         </a>
       </div>
-    <p id="w-node-_63fc4bd2-b787-ab35-1a25-d998b7603097-e38d26fc">Whether you’re building a brand, in search of creative support, or have a digital project to deliver, I&#x27;m here to help. Together, we can design products and services that are sustainably made, ethically sourced, accessible and inclusive.<br><br>I believe in doing things - big or small - that make the world a bit of a better place, and support others to do the same. I belong to a community who are a force for good. Who reduce, re-use, repair, recover and recycle.<br><br>I help others to stop wasting time, money and resources. I ask ‘Could it be made better? More beautiful? For longer? For less cost to the planet and the customer?’</p>
+    <p id="w-node-_63fc4bd2-b787-ab35-1a25-d998b7603097-e38d26fc">Whether you’re starting out, refreshing your brand or have a website to sort, I’m here to help. I design and build, and I’ll guide you through the bits around it too: domains, email, booking systems and Google listings.<br><br>There’s no such thing as a silly question. Ask me anything, and I’ll explain it in plain English.</p>
     </div>
   </div>
   <div class="section wrapper m100">
@@ -62,47 +62,50 @@ foreach (journal_posts() as $p) {
       <div id="w-node-_77bbd182-468a-7062-eb51-db8b3926698e-e38d26fc">
         <div class="content19-items-wrap">
           <div class="content19-headline-wrap">
-            <h3>Over a decade of design industry experience</h3>
-            <p>I&#x27;m multidisciplinary designer. That's a fancy way of saying I work across various kinds of design. Here&#x27;s a summary of the kind of work that I do:</p>
+            <h3>What I do</h3>
           </div>
           <div class="content19-item-wrap">
             <div class="deco-dot"></div>
             <div>
-              <h6>WEB DESIGN AND DEVELOPMENT</h6>
-              <p>From getting a new business their first site up and running, to supporting an established brand with a new look or piece of content. I&#x27;ll help out with everything from picking out a domain name (site address) to publishing your own blog post, or integrating a booking platform.</p>
+              <h6>Websites</h6>
+              <p>From a first site to a full refresh, built so you can update it yourself.</p>
             </div>
           </div>
           <div class="content19-item-wrap">
             <div class="deco-dot"></div>
             <div>
-              <h6>USER EXPERIENCE (UX) DESIGN</h6>
-              <p>Making improvements to your website or app not only makes for happier customers, but an improved set of performance metrics, too. I can help to alleviate pain points of your visitors, speed up the journey to your all-important end goals and make your site sustainable, at the same time.<br></p>
+              <h6>User experience (UX)</h6>
+              <p>Making your website easier to use, so customers book and buy sooner.</p>
             </div>
           </div>
           <div class="content19-item-wrap">
             <div class="deco-dot"></div>
             <div>
-              <h6>DIGITAL DESIGN</h6>
-              <p class="paragraph-70">Whether a product brochure, email campaign or social media assets, I&#x27;m on hand to help you work out what tells your story best, and make it easy for you to share.<br></p>
+              <h6>Branding</h6>
+              <p>A logo and look that fits who you are, used consistently everywhere.</p>
             </div>
           </div>
           <div class="content19-item-wrap">
             <div class="deco-dot"></div>
             <div>
-              <h6>PRINT DESIGN</h6>
-              <p>From business cards to bespoke stationery, magazine publications to marketing material, I&#x27;m happy to help.<br></p>
+              <h6>Print and digital</h6>
+              <p>Business cards, flyers, signage, emails and social media posts.</p>
             </div>
           </div>
           <div class="content19-item-wrap">
             <div class="deco-dot"></div>
             <div>
-              <h6>BRANDING AND CONSULTANCY</h6>
-              <p>No matter if you&#x27;re a brand-new business, or an established firm, your brand is in safe hands. From understanding your target market to point-of-sale design materials, I have the understanding and experience to support.<br></p>
+              <h6>The bits in between</h6>
+              <p>Domains, email, booking platforms and your Google Business Profile.</p>
             </div>
           </div>
         </div>
         <a href="/services" data-w-id="77bbd182-468a-7062-eb51-db8b392669c1" class="button-small w-inline-block">
           <div class="button-h6">Explore services</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
+        </a>
+        <p class="pricing-teaser">Pay for what you need: a one-off project, ongoing support or just an hour of my time.</p>
+        <a href="/pricing" class="button-text w-inline-block">
+          <div class="button-label">See pricing</div><img src="/images/arrow-dark2x.svg" alt="" class="button-arrow">
         </a>
       </div>
     </div>

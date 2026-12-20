@@ -4020,3 +4020,90 @@ a:hover > .work-card-image {
     display: block;
     width: 100%;
 }
+
+/* ------------------------------------------------------------------
+   Pricing and About pages: two equal columns on the 12-column
+   content-grid, matching the homepage's "Kind words" section.
+   ------------------------------------------------------------------ */
+.half-col {
+    grid-area: span 1 / span 6 / span 1 / span 6
+}
+
+.half-col.package-name,
+.half-col.package-text {
+    margin-top: 24px
+}
+
+.package-name h2 {
+    margin-top: 24px;
+    margin-bottom: 10px
+}
+
+.package-text .divider + p {
+    margin-top: 24px
+}
+
+.package-details {
+    font-size: 18px;
+    font-weight: 400
+}
+
+.package-example {
+    opacity: .7
+}
+
+.rate-note {
+    font-size: 16px
+}
+
+.about-photo {
+    width: 100%;
+    height: auto;
+    display: block
+}
+
+.button-row {
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 24px;
+    display: flex
+}
+
+@media screen and (max-width: 991px) {
+    .half-col {
+        grid-area: span 1 / span 4 / span 1 / span 4
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .half-col {
+        grid-area: span 1 / span 6 / span 1 / span 6
+    }
+    .half-col.package-text {
+        margin-top: 0
+    }
+    .half-col.package-text .divider {
+        display: none
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .half-col {
+        grid-area: span 1 / span 4 / span 1 / span 4
+    }
+}
+
+.pricing-teaser {
+    margin-top: 36px;
+    margin-bottom: 10px
+}
+
+.content19-item-wrap > p {
+    margin-top: 8px
+}
+
+/* Buttons in the two-column sections stay the size of their text */
+.half-col > .button-small {
+    display: inline-flex;
+    margin-top: 16px
+}

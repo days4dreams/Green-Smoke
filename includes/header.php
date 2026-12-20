@@ -3,11 +3,13 @@
  * Site header: logo and main navigation.
  * The link for the section you're in is highlighted automatically (is_current in config.php).
  */
+// The logo links to the homepage, so there's no separate Home link.
 $navLinks = [
-    '/'            => 'Home',
     '/work'        => 'Work',
     '/services'    => 'Services',
-    '/the-journal' => 'The Journal',
+    '/pricing'     => 'Pricing',
+    '/about'       => 'About',
+    '/the-journal' => 'Journal',
     '/contact'     => 'Contact',
 ];
 $homeCurrent = is_current('/') ? ' aria-current="page"' : '';
