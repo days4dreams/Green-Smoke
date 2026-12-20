@@ -4341,3 +4341,58 @@ h3 {
 .size3-text.size3-full-clear {
     font-family: Playfair Display, serif
 }
+
+/* Round 2 (after Lauren's preview): smaller menu and subheadings, lighter
+   section titles, and brand colours in place of the big black blocks. */
+.navigation-link {
+    font-size: 16px;
+    margin-left: 12px;
+    margin-right: 12px
+}
+
+.content19-item-wrap h6 {
+    font-size: 19px;
+    line-height: 26px
+}
+
+/* Section titles back to the light sans (Open Sans Light) */
+h3 {
+    font-family: Open Sans, sans-serif;
+    font-weight: 300
+}
+
+/* Big blocks and buttons in brand colours instead of near-black */
+.hero-latest {
+    background-color: var(--cut-grass)
+}
+
+.hero-latest:hover {
+    background-color: #2f3b25
+}
+
+.button-large.hero3-button {
+    background-color: var(--burnt-orange)
+}
+
+.button-large.hero3-button:hover {
+    background-color: #6f3a1f
+}
+
+.button-small,
+.button-large {
+    background-color: var(--cut-grass)
+}
+
+.button-small:hover,
+.button-large:hover {
+    background-color: var(--burnt-orange)
+}
+
+.notification-content {
+    background-color: var(--burnt-orange)
+}
+
+/* The newsletter strip (Services and Journal pages) runs edge to edge in burnt orange */
+.section.wrapper:has(> .other4-grid) {
+    background-color: var(--burnt-orange)
+}
