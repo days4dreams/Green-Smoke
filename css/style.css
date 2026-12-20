@@ -4495,3 +4495,11 @@ h3 {
 .button-large.hero3-button:hover {
     background-color: #c9cfb8
 }
+
+/* "Explore services" on the homepage photo matches the other buttons'
+   text (Open Sans Medium, full strength) */
+.hero2-product-name {
+    font-weight: 500;
+    opacity: 1;
+    color: #18181d
+}
