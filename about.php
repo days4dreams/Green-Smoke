@@ -4,7 +4,7 @@ $description = 'Hello, I’m Lauren: a designer and developer in Ponteland, Nort
 require __DIR__ . '/includes/head.php';
 require_once __DIR__ . '/includes/content.php';
 ?>
-  <div class="section wrapper m100">
+  <div class="section wrapper m100 about-hero">
     <div class="content-grid">
       <div class="half-col about-intro">
         <p class="label">About</p>

@@ -4396,3 +4396,34 @@ h3 {
 .section.wrapper:has(> .other4-grid) {
     background-color: var(--burnt-orange)
 }
+
+/* About: the smoke picture, faded right back, behind the introduction */
+.about-hero {
+    position: relative
+}
+
+.about-hero::before {
+    content: "";
+    position: absolute;
+    top: -100px;
+    bottom: -60px;
+    left: 0;
+    width: 60%;
+    background: url(../images/smoke-billowing.webp) center / cover no-repeat;
+    opacity: .4;
+    -webkit-mask-image: linear-gradient(to right, #000 40%, transparent);
+    mask-image: linear-gradient(to right, #000 40%, transparent);
+    pointer-events: none
+}
+
+.about-hero .content-grid {
+    position: relative
+}
+
+@media screen and (max-width: 767px) {
+    .about-hero::before {
+        width: 100%;
+        -webkit-mask-image: linear-gradient(to bottom, #000 30%, transparent);
+        mask-image: linear-gradient(to bottom, #000 30%, transparent)
+    }
+}
