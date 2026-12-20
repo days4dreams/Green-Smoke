@@ -4468,3 +4468,30 @@ h3 {
 .button-large.hero3-button .button-arrow {
     filter: brightness(0)
 }
+
+/* Round 4: a touch more space between menu letters, a serif "The Journal"
+   label on the homepage card, and both hero greens one tint lighter */
+.navigation-link {
+    letter-spacing: .04em
+}
+
+.hero-latest h5 {
+    font-family: Playfair Display, serif;
+    font-weight: 400
+}
+
+.hero-latest {
+    background-color: #a3ad8b
+}
+
+.hero-latest:hover {
+    background-color: #96a07c
+}
+
+.button-large.hero3-button {
+    background-color: #d8dccb
+}
+
+.button-large.hero3-button:hover {
+    background-color: #c9cfb8
+}
