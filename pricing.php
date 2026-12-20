@@ -52,7 +52,7 @@ $money = function ($amount) {
       <div class="half-col">
         <h3>My rates</h3>
       </div>
-      <div class="half-col">
+      <div class="half-col rates-panel">
         <h4><?= e($money($rates['hour'])) ?> an hour</h4>
         <h4><?= e($money($rates['day'])) ?> a day <span class="rate-note">(for up to 7 hours)</span></h4>
         <h4><?= e($money($rates['week'])) ?> a week <span class="rate-note">(for up to 30 hours)</span></h4>

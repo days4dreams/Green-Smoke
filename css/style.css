@@ -4193,3 +4193,151 @@ input:focus-visible {
     font-size: 44px;
     line-height: 52px
 }
+
+/* Menu: a little larger, in the serif headline font */
+.navigation-link {
+    font-family: Playfair Display, serif;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 0;
+    margin-left: 14px;
+    margin-right: 14px
+}
+
+/* Subheadings beside the little dashes (What I do, Ways to work together,
+   What happens next): serif and a touch larger, so they read as headings */
+.content19-item-wrap h6 {
+    opacity: 1;
+    text-transform: none;
+    font-family: Playfair Display, serif;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 30px;
+    margin-top: 8px;
+    margin-bottom: 4px
+}
+
+/* The dashes themselves: a little longer, lined up with the subheading */
+.deco-dot {
+    width: 18px;
+    height: 3px;
+    margin-top: 22px
+}
+
+.content19-item-wrap h6 + p {
+    margin-top: 4px
+}
+
+/* ==========================================================================
+   Brand touches (December 2026), one step up from the light refresh,
+   taken from the social posts and brand guidelines: serif headlines,
+   one brand colour per block, and a soft star in a lighter tint.
+   ========================================================================== */
+
+:root {
+    --cut-grass: #3a482e;       /* deep olive: reviews and quotes */
+    --cut-grass-tint: #4a5a3d;  /* the star on Cut Grass */
+    --pond-moss: #8a966f;
+    --new-smoke: #ccc8bc;
+    --site-cream: #f2eee8;
+}
+
+/* Section headings in the serif, like the brand's headlines */
+h3 {
+    font-family: Playfair Display, serif;
+    font-weight: 400
+}
+
+/* Client reviews on Cut Grass, with a large soft star, as on social posts */
+.reviews-band {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--cut-grass);
+    color: #fff;
+    padding: 100px 5%;
+    margin-top: 60px
+}
+
+.reviews-band::before {
+    content: "";
+    position: absolute;
+    top: -80px;
+    right: -60px;
+    width: 420px;
+    height: 420px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%234a5a3d' d='M50 0 C53 30 70 47 100 50 C70 53 53 70 50 100 C47 70 30 53 0 50 C30 47 47 30 50 0Z'/%3E%3C/svg%3E") no-repeat center / contain;
+    pointer-events: none
+}
+
+.reviews-band .content-grid {
+    position: relative
+}
+
+.reviews-band h2,
+.reviews-band h4,
+.reviews-band p,
+.reviews-band a {
+    color: #fff
+}
+
+.reviews-band h4 {
+    opacity: .95
+}
+
+.reviews-band p {
+    opacity: .75
+}
+
+.reviews-band a {
+    text-decoration-color: rgba(255, 255, 255, .6)
+}
+
+.reviews-band a:hover {
+    color: var(--new-smoke)
+}
+
+/* The "My rates" block on Pricing sits on a soft cream panel */
+.rates-panel {
+    background-color: var(--site-cream);
+    padding: 36px 40px
+}
+
+/* Thin brand rules between the example projects */
+.package-name .divider,
+.package-text .divider {
+    background-color: var(--pond-moss);
+    opacity: .5
+}
+
+@media screen and (max-width: 767px) {
+    .reviews-band {
+        padding: 60px 5%
+    }
+    .reviews-band::before {
+        width: 240px;
+        height: 240px;
+        top: -40px;
+        right: -60px
+    }
+    .rates-panel {
+        padding: 24px
+    }
+}
+
+.rates-panel h4 {
+    opacity: 1;
+    margin-top: 0;
+    font-family: Playfair Display, serif;
+    font-size: 26px;
+    line-height: 34px
+}
+
+.rates-panel h4 .rate-note {
+    font-family: Open Sans, sans-serif;
+    opacity: .7
+}
+
+/* The newsletter line in the footer, in the serif */
+.size3-text.size3-full-clear {
+    font-family: Playfair Display, serif
+}
