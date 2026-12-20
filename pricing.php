@@ -11,8 +11,8 @@ $money = function ($amount) {
 ?>
   <div class="wrapper m100-80">
     <div class="section">
-      <div class="w-layout-grid headline-grid">
-        <div id="w-node-_5a48a308-2426-3bd2-d7b0-9b78e8791812-1936834c">
+      <div class="layout-grid headline-grid">
+        <div class="page-intro">
           <p class="label">Pricing</p>
           <h1>Working together: <em>flexible</em>, and built around you.</h1>
           <h5>What I want most is for you to get the most from the time and money you spend with me. So nothing here is set in stone. These are starting points, just here to give you an example, and every project is shaped around your business.</h5>
@@ -108,7 +108,7 @@ $money = function ($amount) {
           <h6>4. We begin</h6>
           <p>A <?= e($rates['deposit']) ?>% deposit, and we’re off.</p>
         </div></div>
-        <a href="/contact" class="button-small w-inline-block">
+        <a href="/contact" class="button-small inline-block">
           <div class="button-h6">Say hello</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
         </a>
       </div>

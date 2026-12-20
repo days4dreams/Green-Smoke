@@ -6,7 +6,6 @@
  *   $title        Page title, e.g. "Contact" (the site name is added automatically)
  *   $description  One or two sentences for Google and social media (aim for 150 characters)
  *   $ogImage      Optional. Image for social media shares, e.g. "/images/my-image.jpg"
- *   $wfPage       Optional. Webflow page ID, needed by the Webflow animations for now
  */
 require_once __DIR__ . '/config.php';
 
@@ -16,7 +15,7 @@ $canonical = $site['url'] . (current_path() === '/' ? '/' : current_path());
 $shareImage = $site['url'] . ($ogImage ?? $site['default_image']);
 ?>
 <!DOCTYPE html>
-<html lang="en-GB"<?php if (!empty($wfPage)): ?> data-wf-page="<?= e($wfPage) ?>" data-wf-site="663f659b3bb82a36e38d26f1"<?php endif; ?>>
+<html lang="en-GB">
 <head>
   <meta charset="utf-8">
   <title><?= e($fullTitle) ?></title>
@@ -33,9 +32,7 @@ $shareImage = $site['url'] . ($ogImage ?? $site['default_image']);
   <meta name="twitter:title" content="<?= e($fullTitle) ?>">
   <meta name="twitter:description" content="<?= e($description) ?>">
   <meta name="twitter:image" content="<?= e($shareImage) ?>">
-  <link href="/css/webflow.css?v=<?= filemtime(__DIR__ . '/../css/webflow.css') ?>" rel="stylesheet" type="text/css">
   <link href="/css/style.css?v=<?= filemtime(__DIR__ . '/../css/style.css') ?>" rel="stylesheet" type="text/css">
-  <script>!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script>
   <link href="/images/favicon.ico" rel="shortcut icon" type="image/x-icon">
   <link href="/images/webclip.png" rel="apple-touch-icon">
 </head>

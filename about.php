@@ -43,10 +43,10 @@ require_once __DIR__ . '/includes/content.php';
       <div class="half-col">
         <p>I fit work around family life, which is a privilege, not a pressure. You’ll get honest advice, plain English and no jargon. I’m also a member of Ladies, Wine &amp; Design, and you’ll often find me out running with Ponteland Runners.</p>
         <div class="button-row">
-          <a href="/work" class="button-small w-inline-block">
+          <a href="/work" class="button-small inline-block">
             <div class="button-h6">See my work</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
           </a>
-          <a href="/contact" class="button-small w-inline-block">
+          <a href="/contact" class="button-small inline-block">
             <div class="button-h6">Say hello</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
           </a>
         </div>

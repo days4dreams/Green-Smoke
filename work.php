@@ -13,7 +13,6 @@ if (isset($_GET['slug'])) {
 
 $title = 'Work';
 $description = 'Selected branding, print, digital and web design projects by Green Smoke Studio, an independent design studio in Ponteland, Northumberland.';
-$wfPage = '663f662d6aff4cbce581dee9';
 require __DIR__ . '/includes/head.php';
 require_once __DIR__ . '/includes/content.php';
 
@@ -32,14 +31,14 @@ $tagsInUse = array_filter($workTags, function ($tag) use ($usedTags) {
 ?>
   <div class="section">
   <div class="wrapper m0-100">
-    <div class="w-layout-grid hero3">
-      <div id="w-node-b19f3a35-5a6e-9d07-f59d-77ddb478b140-e581dee9" class="hero3-content">
+    <div class="layout-grid hero3">
+      <div class="work-hero-text hero3-content">
         <div class="label">work</div>
         <h1>A decade of design</h1>
         <h5>I craft beautiful goods and services for businesses and individuals. I work across print and digital design, web and user experience.</h5>
       </div>
-      <div id="w-node-b19f3a35-5a6e-9d07-f59d-77ddb478b147-e581dee9" class="hero3-image"></div>
-      <a id="w-node-b19f3a35-5a6e-9d07-f59d-77ddb478b148-e581dee9" data-w-id="b19f3a35-5a6e-9d07-f59d-77ddb478b148" href="#projects" class="button-large hero2-button w-inline-block">
+      <div class="work-hero-photo hero3-image"></div>
+      <a href="#projects" class="work-hero-button button-large hero2-button inline-block">
         <div class="text-block-7">Jump to selected work</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
       </a>
     </div>
@@ -47,14 +46,14 @@ $tagsInUse = array_filter($workTags, function ($tag) use ($usedTags) {
 </div>
 </div>
   <div class="section wrapper m100">
-    <div class="w-layout-grid content-grid">
-      <div id="w-node-af15f62c-5bbc-7199-15f4-0afa6f264623-e581dee9"><h1>A hop, skip and jump through the world of design.</h1></div>
-      <div id="w-node-af15f62c-5bbc-7199-15f4-0afa6f264626-e581dee9" class="content22-content-wrap">
+    <div class="layout-grid content-grid">
+      <div class="work-intro-left"><h1>A hop, skip and jump through the world of design.</h1></div>
+      <div class="work-intro-right content22-content-wrap">
         <div class="content22-text-wrap">
           <p>After studying Graphic Design at Northumbria University, my first role took me to the wonderful Northern Print studios in Newcastle&#x27;s Ouseburn. After a hop to publishing house Living North, a skip to web design and development with SaaS provider Sage and rather large jump into freelance and two years in New Zealand, it&#x27;s safe to say I&#x27;ve worked my way around the (design) world. It&#x27;s provided a well rounded, insightful look into a variety of businesses, cultures and contracts.</p>
         </div>
         <div>
-          <a data-w-id="af15f62c-5bbc-7199-15f4-0afa6f26462b" href="https://www.behance.net/greensmokestudio" target="_blank" class="button-text w-inline-block">
+          <a href="https://www.behance.net/greensmokestudio" target="_blank" class="button-text inline-block">
             <div class="button-label">See my recent work</div><img src="/images/arrow-dark2x.svg" alt="" class="button-arrow">
           </a>
         </div>
@@ -86,17 +85,17 @@ $tagsInUse = array_filter($workTags, function ($tag) use ($usedTags) {
     </div>
   </div>
   <div class="section wrapper m100">
-    <div class="w-layout-grid content14-grid">
-      <a id="w-node-_732c29ce-6a4a-2d5b-9b4d-6adca51c2dc7-e581dee9" href="https://www.behance.net/greensmokestudio" target="_blank" class="content14-image content14-image1 w-inline-block"></a>
-      <a id="w-node-_732c29ce-6a4a-2d5b-9b4d-6adca51c2dc8-e581dee9" href="https://www.behance.net/greensmokestudio" target="_blank" class="content14-image content14-image2 w-inline-block"></a>
-      <a id="w-node-_732c29ce-6a4a-2d5b-9b4d-6adca51c2dc9-e581dee9" href="https://www.behance.net/greensmokestudio" target="_blank" class="content14-image content14-image3 w-inline-block"></a>
+    <div class="layout-grid content14-grid">
+      <a href="https://www.behance.net/greensmokestudio" target="_blank" class="work-tile-1 content14-image content14-image1 inline-block"></a>
+      <a href="https://www.behance.net/greensmokestudio" target="_blank" class="work-tile-2 content14-image content14-image2 inline-block"></a>
+      <a href="https://www.behance.net/greensmokestudio" target="_blank" class="work-tile-3 content14-image content14-image3 inline-block"></a>
     </div>
   </div>
   <div class="section wrapper m100">
-    <div class="w-layout-grid content24-grid">
-      <div id="w-node-_9f9f099e-f62c-774b-4081-0445d42c2469-e581dee9" class="content-quote"><quote>&quot;Unfailingly kind, friendly and encouraging, infectious in her good humour and enthusiasm, while always producing top-quality work.&quot;</quote></div>
-      <div id="w-node-_9f9f099e-f62c-774b-4081-0445d42c246b-e581dee9" class="content24-image"></div>
-      <div id="w-node-_9f9f099e-f62c-774b-4081-0445d42c246c-e581dee9">
+    <div class="layout-grid content24-grid">
+      <div class="work-quote content-quote"><quote>&quot;Unfailingly kind, friendly and encouraging, infectious in her good humour and enthusiasm, while always producing top-quality work.&quot;</quote></div>
+      <div class="work-quote-photo content24-image"></div>
+      <div class="work-quote-text">
         <div class="content24-item-wrap">
           <div class="deco-dot"></div>
           <div>
