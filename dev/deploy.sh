@@ -69,9 +69,22 @@ lftp_run() { # runs the lftp commands in file $1
 }
 
 # Check the login and folder before doing anything else.
+# The server sometimes refuses a connection for a moment (for example when two
+# publishes run close together), so try up to three times, a minute apart.
 echo "cd $REMOTE" > "$WORK/check.lftp"
-if ! lftp_run "$WORK/check.lftp"; then
-  echo "::error::Couldn't log in to $SFTP_HOST:$PORT or open the folder '$REMOTE'. Check the SFTP secrets." >&2
+connected=no
+for attempt in 1 2 3; do
+  if lftp_run "$WORK/check.lftp"; then
+    connected=yes
+    break
+  fi
+  if [ "$attempt" -lt 3 ]; then
+    echo "Couldn't connect (attempt $attempt of 3). Trying again in 60 seconds..."
+    sleep 60
+  fi
+done
+if [ "$connected" != yes ]; then
+  echo "::error::Couldn't log in to $SFTP_HOST:$PORT or open the folder '$REMOTE' after 3 tries. Check the SFTP secrets, or try again later." >&2
   exit 1
 fi
 
