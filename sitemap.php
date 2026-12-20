@@ -10,6 +10,8 @@ $pages = [
     '/',
     '/work',
     '/services',
+    '/pricing',
+    '/about',
     '/contact',
     '/privacy-policy',
     '/terms',

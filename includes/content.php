@@ -223,6 +223,31 @@ function article_body($text)
     );
 }
 
+/**
+ * Example packages for the Pricing page, from content/packages/, in the
+ * order set by each file's `order:` line (lowest first). Drafts are hidden
+ * on the live site, as with posts and projects.
+ */
+function packages()
+{
+    $list = [];
+    foreach (content_files('packages') as $slug => $path) {
+        [$meta, $body] = read_content_file($path);
+        $package = $meta + ['title' => $slug, 'details' => '', 'order' => 99,
+            'example' => '', 'example_link' => '', 'draft' => false];
+        if ($package['draft'] === true && !is_local_preview()) {
+            continue;
+        }
+        $package['slug'] = $slug;
+        $package['body'] = $body;
+        $list[] = $package;
+    }
+    usort($list, function ($a, $b) {
+        return (int) $a['order'] <=> (int) $b['order'];
+    });
+    return $list;
+}
+
 /** "Web Design" -> "web-design", for filter addresses like /work?tag=web-design */
 function tag_slug($tag)
 {

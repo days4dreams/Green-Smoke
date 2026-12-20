@@ -30,6 +30,8 @@
         <div id="w-node-_935d82e8-2595-13f2-9ea9-75c2ca9e38ed-ca9e38d5" class="footer2-links-wrap">
         <a href="/work" class="footer2-link">Work</a>
         <a href="/services" class="footer2-link">Services</a>
+        <a href="/pricing" class="footer2-link">Pricing</a>
+        <a href="/about" class="footer2-link">About</a>
         <a href="/contact" class="footer2-link">Contact</a>
         </div>
         <div id="w-node-_935d82e8-2595-13f2-9ea9-75c2ca9e38f4-ca9e38d5" class="footer2-links-wrap">
@@ -47,7 +49,7 @@
         <p class="small">Registered Address <?= e(address_line($site)) ?>. Company number <?= e($site['company_number']) ?>.</p>
     </div>
     <div id="w-node-_935d82e8-2595-13f2-9ea9-75c2ca9e3902-ca9e38d5">
-        <div class="footer2-disclaimer-wrap w-support-grid"><p class="small">Proud supporters of Ecologi for more than three years, find which projects we've supported recently on our <a href="https://ecologi.com/laurenyoung">Ecologi Profile.</a></p>
+        <div class="footer2-disclaimer-wrap w-support-grid">
         <div id="wcb" class="carbonbadge wcb-d"></div><script src="https://unpkg.com/website-carbon-badges@1.1.3/b.min.js" defer></script>
         </div>
     </div>

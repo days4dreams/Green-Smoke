@@ -1,6 +1,6 @@
 <?php
 $title = 'Services';
-$description = 'Graphic, print, digital, web and user experience design services for businesses and individuals, from Green Smoke Studio in Ponteland, Northumberland.';
+$description = 'Websites, branding, print and digital design from your own handy designer in Ponteland, Northumberland, plus help with domains, email, booking platforms and more.';
 $wfPage = '6641ed9f01fc37d321b6feae';
 require __DIR__ . '/includes/head.php';
 ?>
@@ -9,8 +9,8 @@ require __DIR__ . '/includes/head.php';
       <div class="w-layout-grid hero4-grid">
         <div id="w-node-_67aeeab6-7c09-b237-84ed-fb8f01af4b58-21b6feae" class="hero4-title">
           <div class="label">Services</div>
-          <h1>For considered and creative designs that you <em>can&#x27;t wait to share</em>.</h1>
-          <h5>I serve businesses and individuals with solutions that are considered and creative. I help turn <em>vision</em> in to <em>reality</em>.</h5>
+          <h1>Your own <em>handy</em> designer.</h1>
+          <h5>I design and build websites, brands, print and digital marketing for small businesses. And because I’m a developer too, I can help with the techy bits behind the scenes. I’m based in Ponteland, and love working locally.</h5>
         </div>
         <div id="w-node-_67aeeab6-7c09-b237-84ed-fb8f01af4b68-21b6feae" class="hero4-image-wrap">
           <div class="hero4-image"></div>
@@ -30,9 +30,8 @@ require __DIR__ . '/includes/head.php';
   <div class="section wrapper m100">
     <div class="w-layout-grid headline-grid">
       <div id="w-node-df8fd731-6f9d-02a7-b2d4-ed733ede16bf-21b6feae">
-        <h2>Tell me what you want to <em>achieve</em>, I&#x27;ll help you do so.<br></h2>
-        <p>Clients often come to a designer with something specific in mind; &quot;I need 500 flyers&quot;, for example. Whilst I&#x27;m happy to help, I&#x27;m also interested in what&#x27;s behind that request. What&#x27;s the bigger goal? And how can the time you spend with me be best spent on reaching those ambitions?</p>
-        <p>For good design, and good advice, I&#x27;m here to help.</p>
+        <h2>Tell me what you want to <em>achieve</em>.</h2>
+        <p>People often come to me with something specific in mind (“I need 500 flyers”). I’m happy to help with that. I’m also interested in what’s behind it. What’s the bigger goal? And how can your time and money with me do the most to get you there?</p>
       </div>
     </div>
   </div>
@@ -46,33 +45,52 @@ require __DIR__ . '/includes/head.php';
       <div id="w-node-e4cd938d-2639-fefe-7440-6f6eba275050-21b6feae">
         <div class="label">Web design and development</div>
         <h3>Websites</h3>
-        <p>Let&#x27;s design a website that <strong>delights your visitors and delivers results</strong>. Let&#x27;s launch a site that&#x27;s a joy to use and keeps customers coming back. Let&#x27;s use advertising that <strong>captivates your market</strong>. <br><br>I develop digital experiences that are <strong>aligned to your brand </strong>and are<strong> accessible, inclusive and on budget.</strong></p>
+        <p>A website that’s easy to use, easy to update and brings you enquiries. I design it, build it and show you how to look after it. No gatekeeping, no silly questions, just plain English and someone to call when you’re not sure.</p>
       </div>
       <div id="w-node-e4cd938d-2639-fefe-7440-6f6eba275065-21b6feae">
-        <div class="label">user experience (UX)</div>
-        <h3>UX Design</h3>
-        <p>I design digital experiences that are <strong>engaging, intuitive and enjoyable</strong>. I work to ensure your website makes the user&#x27;s task a breeze; so they shop easier, search quicker, speak to you sooner. <br><br>By <strong>putting the customer&#x27;s needs first</strong>, we help your website become a success.</p>
+        <div class="label">User experience (UX)</div>
+        <h3>UX design</h3>
+        <p>Making your website easier to use, faster or more reliable, so customers find what they need, book sooner or get in touch.</p>
       </div>
     </div>
   </div>
   <div class="section wrapper m100">
     <div class="w-layout-grid headline-grid">
       <div id="w-node-a2a4c151-9c6e-5d8b-44fa-757c34d75e6f-21b6feae">
-        <div class="label">digital and print design</div>
-        <h3>Graphic Design</h3>
-        <p>Capture your target audience with stationery, promotional material and social media content that is <strong>clear and compelling</strong>. Make your event shine with design you can&#x27;t wait to share. From a business card to email marketing, choose deliver <strong>design that elevates, excites</strong>, and is <strong>sustainable and ethical</strong> too.</p>
+        <div class="label">Digital and print design</div>
+        <h3>Print and digital design</h3>
+        <p>Business signage, flyers, emails, social media posts and templates you can edit yourself.</p>
       </div>
       <div id="w-node-a2a4c151-9c6e-5d8b-44fa-757c34d75e7f-21b6feae">
-        <div class="label">brands and consultancy</div>
+        <div class="label">Brands and consultancy</div>
         <h3>Branding</h3>
-        <p>Together, we&#x27;ll capture your <strong>ethos, passion and expertise</strong> and craft a brand that aligns with you who you are. Through conversation and consideration, I&#x27;ll design an aesthetic that <strong>captures the attention and imagination </strong>of your new customers.</p>
+        <p>A logo and look that fits who you are, with simple brand guidelines so everything you make looks like it belongs together. I’ll cover what you need and leave out what you don’t. No cookie-cutter stuff, just value for your money.</p>
+      </div>
+    </div>
+  </div>
+  <div class="section wrapper m100">
+    <div class="content-grid">
+      <div class="half-col">
+        <h3>So much more than <em>just design</em></h3>
+        <p>The bits that sit around design can be the trickiest. I can help with:</p>
+      </div>
+      <div class="half-col">
+        <div class="content19-item-wrap"><div class="deco-dot"></div><p>Domains and hosting (think of your domain as your plot, and hosting as the council tax)</p></div>
+        <div class="content19-item-wrap"><div class="deco-dot"></div><p>Business email</p></div>
+        <div class="content19-item-wrap"><div class="deco-dot"></div><p>Booking and shop platforms</p></div>
+        <div class="content19-item-wrap"><div class="deco-dot"></div><p>Your Google Business Profile</p></div>
+        <div class="content19-item-wrap"><div class="deco-dot"></div><p>How much to write, and which pictures to use</p></div>
+        <div class="content19-item-wrap"><div class="deco-dot"></div><p>Connecting the dots: payment providers, automated emails, marketing and more</p></div>
+        <a href="/pricing" class="button-small w-inline-block">
+          <div class="button-h6">See prices and ways to work together</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
+        </a>
       </div>
     </div>
   </div>
   <div class="section wrapper m100">
     <div class="w-layout-grid content11-grid">
       <div id="w-node-_11609558-0820-b777-18c9-97c4e229cadc-21b6feae" class="content11-headline-wrap">
-        <h3>There&#x27;s no such thing as a <em>silly question</em>. That&#x27;s something I tell my clients when we start working together. Because you can <em>look to me</em> for guidance, as well as good design.</h3>
+        <h3>There’s no such thing as a <em>silly question</em>. I’ll guide you through it.</h3>
       </div>
       <div id="w-node-_11609558-0820-b777-18c9-97c4e229cae7-21b6feae" class="image-wrap">
         <div class="content11-image"></div>
