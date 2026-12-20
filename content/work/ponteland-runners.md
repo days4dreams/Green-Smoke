@@ -4,9 +4,8 @@ client: Ponteland Runners and Triathlon Club
 year: 2026
 tags: Web Design, Web Development, UX Design
 summary: A new website for Ponteland's running and triathlon club, easy for the committee to update.
-# Add a cover image in /images/work/ and its path here, e.g. /images/work/ponteland-runners.jpg
-image:
-image_alt:
+image: /images/work/ponteland-runners.jpg
+image_alt: The Ponteland Runners homepage, with photos of club members
 # Where the card links to until this project has its own page (e.g. Behance)
 link:
 featured: false
