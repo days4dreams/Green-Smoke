@@ -7,6 +7,18 @@ DirectoryIndex index.php
 
 RewriteEngine On
 
+# One address for the whole site: https://www.greensmokestudio.com
+# Visitors to http:// or to greensmokestudio.com (no www) are sent there
+# permanently, so Google sees one copy of each page, not four.
+# Only applies to the real domain, so local previews are unaffected.
+# .well-known is left alone: the hosting uses it to renew the security certificate.
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteCond %{HTTP_HOST} ^(www\.)?greensmokestudio\.com$ [NC]
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteRule ^ https://www.greensmokestudio.com%{REQUEST_URI} [R=301,L,NE]
+
 # Hidden files (e.g. the deploy record .deploy-manifest) are never served.
 # .well-known is allowed: it's used for security certificates.
 RewriteRule (^|/)\.(?!well-known/) - [R=404,L]

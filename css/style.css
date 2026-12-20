@@ -4107,3 +4107,89 @@ a:hover > .work-card-image {
     display: inline-flex;
     margin-top: 16px
 }
+
+/* ==========================================================================
+   Light refresh (December 2026)
+   Small polish on top of the existing design: brand colours on hover and
+   focus, slightly stronger body text, consistent labels. Layouts unchanged.
+   To undo any part, delete its rule below.
+   ========================================================================== */
+
+:root {
+    --burnt-orange: #884626;   /* brand accent (also the little dashes by lists) */
+    --stone-ground: #d8c2ae;   /* brand warm beige */
+}
+
+/* Body text a touch darker, so the light font is easier to read */
+p {
+    opacity: .8
+}
+
+/* Buttons warm to burnt orange on hover, and their arrow nudges forward */
+.button-small,
+.button-large {
+    transition: background-color .2s ease
+}
+
+.button-small:hover,
+.button-large:hover,
+.button-large.hero3-button:hover {
+    background-color: var(--burnt-orange)
+}
+
+.button-arrow {
+    transition: transform .2s ease
+}
+
+a:hover .button-arrow {
+    transform: translateX(4px)
+}
+
+.button-text:hover,
+.hero-link-wrap:hover {
+    color: var(--burnt-orange)
+}
+
+/* Links within text: a thin burnt orange underline */
+p a,
+li a,
+.rich-text a {
+    text-decoration-color: var(--burnt-orange);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    transition: color .2s ease
+}
+
+p a:hover,
+li a:hover,
+.rich-text a:hover {
+    color: var(--burnt-orange)
+}
+
+/* Keyboard users see where they are */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 2px solid var(--burnt-orange);
+    outline-offset: 3px
+}
+
+/* Highlighted text in the brand beige */
+::selection {
+    background-color: var(--stone-ground);
+    color: #18181d
+}
+
+/* Small labels ("Services", "Pricing" and the tags above each service)
+   in spaced capitals, as in the brand guidelines */
+.label {
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    font-size: 11px
+}
+
+/* A second-level heading that looks like a page title (e.g. the Work page intro) */
+.heading-large {
+    font-size: 44px;
+    line-height: 52px
+}

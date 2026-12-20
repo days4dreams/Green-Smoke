@@ -1,6 +1,6 @@
 <?php
-$title = 'About';
-$description = 'Hello, I’m Lauren: a designer and developer based in Ponteland, Northumberland, with two decades of design experience, helping local businesses look as good as they actually are.';
+$title = 'About Lauren, designer and developer in Ponteland';
+$description = 'Hello, I’m Lauren: a designer and developer in Ponteland, Northumberland, helping local businesses look as good as they actually are.';
 require __DIR__ . '/includes/head.php';
 require_once __DIR__ . '/includes/content.php';
 ?>
