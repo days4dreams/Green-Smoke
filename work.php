@@ -11,8 +11,8 @@ if (isset($_GET['slug'])) {
     return;
 }
 
-$title = 'Work';
-$description = 'Selected branding, print, digital and web design projects by Green Smoke Studio, an independent design studio in Ponteland, Northumberland.';
+$title = 'Design and web projects';
+$description = 'Websites, branding, print and digital design for businesses in Ponteland, Northumberland and beyond, by Green Smoke Studio.';
 $wfPage = '663f662d6aff4cbce581dee9';
 require __DIR__ . '/includes/head.php';
 require_once __DIR__ . '/includes/content.php';
@@ -35,7 +35,7 @@ $tagsInUse = array_filter($workTags, function ($tag) use ($usedTags) {
     <div class="w-layout-grid hero3">
       <div id="w-node-b19f3a35-5a6e-9d07-f59d-77ddb478b140-e581dee9" class="hero3-content">
         <div class="label">work</div>
-        <h1>A decade of design</h1>
+        <h1>Two decades of design</h1>
         <h5>I craft beautiful goods and services for businesses and individuals. I work across print and digital design, web and user experience.</h5>
       </div>
       <div id="w-node-b19f3a35-5a6e-9d07-f59d-77ddb478b147-e581dee9" class="hero3-image"></div>
@@ -48,7 +48,7 @@ $tagsInUse = array_filter($workTags, function ($tag) use ($usedTags) {
 </div>
   <div class="section wrapper m100">
     <div class="w-layout-grid content-grid">
-      <div id="w-node-af15f62c-5bbc-7199-15f4-0afa6f264623-e581dee9"><h1>A hop, skip and jump through the world of design.</h1></div>
+      <div id="w-node-af15f62c-5bbc-7199-15f4-0afa6f264623-e581dee9"><h2 class="heading-large">A hop, skip and jump through the world of design.</h2></div>
       <div id="w-node-af15f62c-5bbc-7199-15f4-0afa6f264626-e581dee9" class="content22-content-wrap">
         <div class="content22-text-wrap">
           <p>After studying Graphic Design at Northumbria University, my first role took me to the wonderful Northern Print studios in Newcastle&#x27;s Ouseburn. After a hop to publishing house Living North, a skip to web design and development with SaaS provider Sage and rather large jump into freelance and two years in New Zealand, it&#x27;s safe to say I&#x27;ve worked my way around the (design) world. It&#x27;s provided a well rounded, insightful look into a variety of businesses, cultures and contracts.</p>

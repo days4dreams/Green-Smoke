@@ -121,6 +121,10 @@ foreach (journal_posts() as $p) {
       <div id="w-node-_4a2cdaf8-cedc-8e5b-f623-3241689f6ace-e38d26fc" class="image-wrap">
         <div class="content-image2"></div>
       </div>
+    </div>
+  </div>
+  <div class="section reviews-band">
+    <div class="w-layout-grid content-grid">
       <div id="w-node-_4a2cdaf8-cedc-8e5b-f623-3241689f6ad0-e38d26fc" class="content-product-name-wrap">
         <h2>Kind words from recent clients.</h2>
       </div>

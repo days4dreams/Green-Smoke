@@ -1,5 +1,5 @@
 <?php
-$title = 'Services';
+$title = 'Web design, branding and print services in Ponteland';
 $description = 'Websites, branding, print and digital design from your own handy designer in Ponteland, Northumberland, plus help with domains, email, booking platforms and more.';
 $wfPage = '6641ed9f01fc37d321b6feae';
 require __DIR__ . '/includes/head.php';

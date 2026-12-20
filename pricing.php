@@ -1,6 +1,6 @@
 <?php
-$title = 'Pricing';
-$description = 'How to work with Green Smoke Studio in Ponteland: one-off projects, ongoing in-house design or an hour of help. £45 an hour, with day and week caps, and real example projects.';
+$title = 'Pricing for web design and branding';
+$description = 'Ways to work with Green Smoke Studio in Ponteland: one-off projects, an in-house designer or a Power Hour. £45 an hour, with day and week caps.';
 require __DIR__ . '/includes/head.php';
 require_once __DIR__ . '/includes/content.php';
 
@@ -52,7 +52,7 @@ $money = function ($amount) {
       <div class="half-col">
         <h3>My rates</h3>
       </div>
-      <div class="half-col">
+      <div class="half-col rates-panel">
         <h4><?= e($money($rates['hour'])) ?> an hour</h4>
         <h4><?= e($money($rates['day'])) ?> a day <span class="rate-note">(for up to 7 hours)</span></h4>
         <h4><?= e($money($rates['week'])) ?> a week <span class="rate-note">(for up to 30 hours)</span></h4>

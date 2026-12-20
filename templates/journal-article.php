@@ -5,6 +5,18 @@ $intro = $post['intro'] ?? '' ?: $post['summary'];
 $title = $post['title'];
 $description = $intro;
 $ogImage = $post['image'];
+$ogType = 'article';
+// Tells Google this page is an article, who wrote it and when.
+$schemaExtra = [[
+    '@type'         => 'BlogPosting',
+    'headline'      => $post['title'],
+    'description'   => $intro,
+    'image'         => $site['url'] . $post['image'],
+    'datePublished' => $post['date'],
+    'author'        => ['@type' => 'Person', 'name' => $post['author']],
+    'publisher'     => ['@id' => $site['url'] . '/#business'],
+    'mainEntityOfPage' => $site['url'] . $post['url'],
+]];
 $wfPage = '6641f6461590de74e874a22d';
 require __DIR__ . '/../includes/head.php';
 ?>

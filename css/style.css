@@ -4107,3 +4107,399 @@ a:hover > .work-card-image {
     display: inline-flex;
     margin-top: 16px
 }
+
+/* ==========================================================================
+   Light refresh (December 2026)
+   Small polish on top of the existing design: brand colours on hover and
+   focus, slightly stronger body text, consistent labels. Layouts unchanged.
+   To undo any part, delete its rule below.
+   ========================================================================== */
+
+:root {
+    --burnt-orange: #884626;   /* brand accent (also the little dashes by lists) */
+    --stone-ground: #d8c2ae;   /* brand warm beige */
+}
+
+/* Body text a touch darker, so the light font is easier to read */
+p {
+    opacity: .8
+}
+
+/* Buttons warm to burnt orange on hover, and their arrow nudges forward */
+.button-small,
+.button-large {
+    transition: background-color .2s ease
+}
+
+.button-small:hover,
+.button-large:hover,
+.button-large.hero3-button:hover {
+    background-color: var(--burnt-orange)
+}
+
+.button-arrow {
+    transition: transform .2s ease
+}
+
+a:hover .button-arrow {
+    transform: translateX(4px)
+}
+
+.button-text:hover,
+.hero-link-wrap:hover {
+    color: var(--burnt-orange)
+}
+
+/* Links within text: a thin burnt orange underline */
+p a,
+li a,
+.rich-text a {
+    text-decoration-color: var(--burnt-orange);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    transition: color .2s ease
+}
+
+p a:hover,
+li a:hover,
+.rich-text a:hover {
+    color: var(--burnt-orange)
+}
+
+/* Keyboard users see where they are */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 2px solid var(--burnt-orange);
+    outline-offset: 3px
+}
+
+/* Highlighted text in the brand beige */
+::selection {
+    background-color: var(--stone-ground);
+    color: #18181d
+}
+
+/* Small labels ("Services", "Pricing" and the tags above each service)
+   in spaced capitals, as in the brand guidelines */
+.label {
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    font-size: 11px
+}
+
+/* A second-level heading that looks like a page title (e.g. the Work page intro) */
+.heading-large {
+    font-size: 44px;
+    line-height: 52px
+}
+
+/* Menu: a little larger, in the serif headline font */
+.navigation-link {
+    font-family: Playfair Display, serif;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 0;
+    margin-left: 14px;
+    margin-right: 14px
+}
+
+/* Subheadings beside the little dashes (What I do, Ways to work together,
+   What happens next): serif and a touch larger, so they read as headings */
+.content19-item-wrap h6 {
+    opacity: 1;
+    text-transform: none;
+    font-family: Playfair Display, serif;
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 30px;
+    margin-top: 8px;
+    margin-bottom: 4px
+}
+
+/* The dashes themselves: a little longer, lined up with the subheading */
+.deco-dot {
+    width: 18px;
+    height: 3px;
+    margin-top: 22px
+}
+
+.content19-item-wrap h6 + p {
+    margin-top: 4px
+}
+
+/* ==========================================================================
+   Brand touches (December 2026), one step up from the light refresh,
+   taken from the social posts and brand guidelines: serif headlines,
+   one brand colour per block, and a soft star in a lighter tint.
+   ========================================================================== */
+
+:root {
+    --cut-grass: #3a482e;       /* deep olive: reviews and quotes */
+    --cut-grass-tint: #4a5a3d;  /* the star on Cut Grass */
+    --pond-moss: #8a966f;
+    --new-smoke: #ccc8bc;
+    --site-cream: #f2eee8;
+}
+
+/* Section headings in the serif, like the brand's headlines */
+h3 {
+    font-family: Playfair Display, serif;
+    font-weight: 400
+}
+
+/* Client reviews on Cut Grass, with a large soft star, as on social posts */
+.reviews-band {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--cut-grass);
+    color: #fff;
+    padding: 100px 5%;
+    margin-top: 60px
+}
+
+.reviews-band::before {
+    /* Green Smoke "gs" monogram as a faint watermark (images/gss-watermark.svg) */
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: -40px;
+    width: 560px;
+    height: 420px;
+    transform: translateY(-50%);
+    background: url(../images/gss-watermark.svg) no-repeat center / contain;
+    opacity: .14;
+    pointer-events: none
+}
+
+.reviews-band .content-grid {
+    position: relative
+}
+
+.reviews-band h2,
+.reviews-band h4,
+.reviews-band p,
+.reviews-band a {
+    color: #fff
+}
+
+.reviews-band h4 {
+    opacity: .95
+}
+
+.reviews-band p {
+    opacity: .75
+}
+
+.reviews-band a {
+    text-decoration-color: rgba(255, 255, 255, .6)
+}
+
+.reviews-band a:hover {
+    color: var(--new-smoke)
+}
+
+/* The "My rates" block on Pricing sits on a soft cream panel */
+.rates-panel {
+    background-color: var(--site-cream);
+    padding: 36px 40px
+}
+
+/* Thin brand rules between the example projects */
+.package-name .divider,
+.package-text .divider {
+    background-color: var(--pond-moss);
+    opacity: .5
+}
+
+@media screen and (max-width: 767px) {
+    .reviews-band {
+        padding: 60px 5%
+    }
+    .reviews-band::before {
+        width: 320px;
+        height: 240px;
+        right: -60px
+    }
+    .rates-panel {
+        padding: 24px
+    }
+}
+
+.rates-panel h4 {
+    opacity: 1;
+    margin-top: 0;
+    font-family: Playfair Display, serif;
+    font-size: 26px;
+    line-height: 34px
+}
+
+.rates-panel h4 .rate-note {
+    font-family: Open Sans, sans-serif;
+    opacity: .7
+}
+
+/* The newsletter line in the footer, in the serif */
+.size3-text.size3-full-clear {
+    font-family: Playfair Display, serif
+}
+
+/* Round 2 (after Lauren's preview): smaller menu and subheadings, lighter
+   section titles, and brand colours in place of the big black blocks. */
+.navigation-link {
+    font-size: 16px;
+    margin-left: 12px;
+    margin-right: 12px
+}
+
+.content19-item-wrap h6 {
+    font-size: 19px;
+    line-height: 26px
+}
+
+/* Section titles back to the light sans (Open Sans Light) */
+h3 {
+    font-family: Open Sans, sans-serif;
+    font-weight: 300
+}
+
+/* Big blocks and buttons in brand colours instead of near-black */
+.hero-latest {
+    background-color: var(--cut-grass)
+}
+
+.hero-latest:hover {
+    background-color: #2f3b25
+}
+
+.button-large.hero3-button {
+    background-color: var(--burnt-orange)
+}
+
+.button-large.hero3-button:hover {
+    background-color: #6f3a1f
+}
+
+.button-small,
+.button-large {
+    background-color: var(--cut-grass)
+}
+
+.button-small:hover,
+.button-large:hover {
+    background-color: var(--burnt-orange)
+}
+
+.notification-content {
+    background-color: var(--burnt-orange)
+}
+
+/* The newsletter strip (Services and Journal pages) runs edge to edge in burnt orange */
+.section.wrapper:has(> .other4-grid) {
+    background-color: var(--burnt-orange)
+}
+
+/* About: the smoke picture, faded right back, behind the introduction */
+.about-hero {
+    position: relative
+}
+
+.about-hero::before {
+    content: "";
+    position: absolute;
+    top: -100px;
+    bottom: -60px;
+    left: 0;
+    width: 60%;
+    background: url(../images/smoke-billowing.webp) center / cover no-repeat;
+    opacity: .4;
+    -webkit-mask-image: linear-gradient(to right, #000 40%, transparent);
+    mask-image: linear-gradient(to right, #000 40%, transparent);
+    pointer-events: none
+}
+
+.about-hero .content-grid {
+    position: relative
+}
+
+@media screen and (max-width: 767px) {
+    .about-hero::before {
+        width: 100%;
+        -webkit-mask-image: linear-gradient(to bottom, #000 30%, transparent);
+        mask-image: linear-gradient(to bottom, #000 30%, transparent)
+    }
+}
+
+/* Homepage hero (round 3): the print-cards photo in place of the smoke,
+   and the two blocks under the headline in light greens with dark text. */
+:root {
+    --sage-light: #c9cfb8;   /* lightest green: a soft tint of Pond Moss */
+}
+
+.hero2-image {
+    background-image: url(../images/home/print-cards.jpg);
+    background-position: 50% 40%
+}
+
+.hero-latest {
+    background-color: var(--pond-moss);
+    color: #18181d
+}
+
+.hero-latest:hover {
+    background-color: #7d8964
+}
+
+.hero-latest h5,
+.hero-latest .text-block-12 {
+    color: #18181d
+}
+
+.button-large.hero3-button {
+    background-color: var(--sage-light);
+    color: #18181d
+}
+
+.button-large.hero3-button:hover {
+    background-color: #b9c0a5
+}
+
+/* Its arrow turns dark to match the text */
+.button-large.hero3-button .button-arrow {
+    filter: brightness(0)
+}
+
+/* Round 4: a touch more space between menu letters, a serif "The Journal"
+   label on the homepage card, and both hero greens one tint lighter */
+.navigation-link {
+    letter-spacing: .04em
+}
+
+.hero-latest h5 {
+    font-family: Playfair Display, serif;
+    font-weight: 400
+}
+
+.hero-latest {
+    background-color: #a3ad8b
+}
+
+.hero-latest:hover {
+    background-color: #96a07c
+}
+
+.button-large.hero3-button {
+    background-color: #d8dccb
+}
+
+.button-large.hero3-button:hover {
+    background-color: #c9cfb8
+}
+
+/* "Explore services" on the homepage photo matches the other buttons'
+   text (Open Sans Medium, full strength) */
+.hero2-product-name {
+    font-weight: 500;
+    opacity: 1;
+    color: #18181d
+}
