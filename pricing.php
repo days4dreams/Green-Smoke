@@ -129,7 +129,7 @@ $shownPackages = array_filter($allPackages, function ($p) use ($activeTag) {
     </div>
   </div>
 
-  <div class="section rates-band">
+  <div class="section rates-band next-band">
     <div class="content-grid">
       <div class="half-col">
         <h3>What happens next</h3>

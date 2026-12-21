@@ -4808,3 +4808,125 @@ h3 {
 .other4-grid > a {
     text-decoration: none
 }
+
+/* ------------------------------------------------------------------
+   Round 6 (December 2026)
+   ------------------------------------------------------------------ */
+
+/* Large shapes may run off the side of the page without a sideways scroll */
+html,
+body {
+    overflow-x: clip
+}
+
+/* The gs icon in page headers: lighter, much larger, more abstract */
+.gs-icon-art {
+    top: -140px;
+    right: -320px;
+    width: 900px;
+    height: 680px
+}
+
+/* "Kind words" on the homepage: the gs watermark bigger and fainter */
+.reviews-band::before {
+    right: -280px;
+    width: 1100px;
+    height: 820px;
+    opacity: .09
+}
+
+/* Pricing: the ampersand in beige, upright */
+.ways-ampersand {
+    font-style: normal;
+    color: var(--stone-ground)
+}
+
+/* A little more room between the one-third and two-thirds columns */
+.two-thirds-col {
+    padding-left: 48px
+}
+
+/* Example projects: two options sit closer together, and the times and
+   prices are in a lighter weight */
+.package-option {
+    margin-bottom: 0;
+    line-height: 30px
+}
+
+.package-details {
+    font-weight: 300
+}
+
+/* "What happens next": a large white gs, cut off at the bottom left */
+.next-band {
+    position: relative;
+    overflow: hidden
+}
+
+.next-band::before {
+    content: "";
+    position: absolute;
+    left: -160px;
+    bottom: -260px;
+    width: 760px;
+    height: 570px;
+    background: url(../images/gs-icon-white.svg) no-repeat center / contain;
+    pointer-events: none
+}
+
+.next-band .content-grid {
+    position: relative
+}
+
+/* Homepage: the Journal card a further step lighter */
+.hero-latest {
+    background-color: #bac1a5
+}
+
+.hero-latest:hover {
+    background-color: #adb596
+}
+
+/* Homepage "What I do": the heading starts level with the top of the photo */
+.content19-headline-wrap h3 {
+    margin-top: 0
+}
+
+@media screen and (max-width: 991px) {
+    .two-thirds-col {
+        padding-left: 0
+    }
+    .gs-icon-art {
+        top: -80px;
+        right: -200px;
+        width: 560px;
+        height: 420px;
+        opacity: 1
+    }
+    .reviews-band::before {
+        width: 640px;
+        height: 480px;
+        right: -220px
+    }
+    .next-band::before {
+        width: 480px;
+        height: 360px;
+        left: -120px;
+        bottom: -180px
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .gs-icon-art {
+        top: -60px;
+        right: -160px;
+        width: 400px;
+        height: 300px;
+        opacity: 1
+    }
+}
+
+/* Crop the big header icon at the edges of its own block */
+.wrapper:has(.gs-icon-hero) {
+    overflow: clip
+}
