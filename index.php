@@ -118,21 +118,43 @@ foreach (journal_posts() as $p) {
     </div>
     <div class="work-gallery">
 <?php
-// A "brick" gallery of recent work. Each line: image file in
-// images/home/gallery/, its description, and its shape (wide, tall or square).
-$gallery = [
-    ['staying-season-guides', 'Guide pages designed for the Staying Season holiday homes websites', 'wide'],
-    ['invitation-suite', 'A dark green wedding invitation suite with white script lettering', 'tall'],
-    ['waiheke-marina-brand', 'Brand and design system pages for Waiheke Marina', 'wide'],
-    ['invitation-rsvp', 'Close-up of a printed wedding RSVP card', 'tall'],
-    ['hawkes-bay-suzuki-website', 'Website design for Hawke’s Bay Suzuki on desktop and mobile', 'wide'],
-    ['save-the-date', 'A black save the date card with white serif lettering', 'tall'],
-    ['sage-design-system', 'Design system components created for Sage', 'wide'],
-    ['wedding-stationery', 'Wedding stationery and envelopes with vintage stamps', 'tall'],
+// A "brick" gallery of recent work, one row per group below. Each photo is
+// [file in images/home/gallery/, its description]. Photos in a row share
+// the same height and are never cropped: wider photos simply get more room.
+$galleryRows = [
+    [
+        ['staying-season-guides', 'Guide pages designed for the Staying Season holiday homes websites'],
+        ['invitation-suite', 'A dark green wedding invitation suite with white script lettering'],
+    ],
+    [
+        ['bespoke-millinery-box', 'A pale blue Bespoke Millinery gift box with a crystal hair vine and ribbon'],
+        ['waiheke-marina-brand', 'Brand and design system pages for Waiheke Marina'],
+    ],
+    [
+        ['cowells-brand-guidelines', 'Brand guideline pages designed for Cowell’s Garden Centre'],
+        ['invitation-rsvp', 'Close-up of a printed wedding RSVP card'],
+    ],
+    [
+        ['sage-design-system', 'Design system components created for Sage'],
+        ['save-the-date', 'A black save the date card with white serif lettering'],
+        ['hawkes-bay-suzuki-website', 'Website design for Hawke’s Bay Suzuki on desktop and mobile'],
+    ],
+    [
+        ['wedding-stationery', 'Wedding stationery and envelopes with vintage stamps'],
+        ['ypte-brand-guidelines', 'Brand guideline pages designed for Your Property Tax Expert'],
+    ],
 ];
-foreach ($gallery as [$file, $alt, $shape]):
+foreach ($galleryRows as $row):
 ?>
-      <div class="work-gallery-item is-<?= e($shape) ?>"><?= image_tag("/images/home/gallery/$file.jpg", $alt, '', true, '(max-width: 767px) 100vw, 60vw') ?></div>
+      <div class="work-gallery-row<?= count($row) > 2 ? ' is-trio' : '' ?>">
+<?php foreach ($row as [$file, $alt]):
+    $src = "/images/home/gallery/$file.jpg";
+    $size = @getimagesize(__DIR__ . $src);
+    $ratio = $size ? round($size[0] / $size[1], 3) : 1; // width ÷ height
+?>
+        <div class="work-gallery-item" style="--ratio: <?= $ratio ?>"><?= image_tag($src, $alt, '', true, '(max-width: 767px) 100vw, 60vw') ?></div>
+<?php endforeach; ?>
+      </div>
 <?php endforeach; ?>
     </div>
   </div>
@@ -150,6 +172,40 @@ foreach ($gallery as [$file, $alt, $shape]):
           <p>Laura Mace – </em>
           <a href="https://www.google.com/search?q=green+smoke+studio&amp;oq=green+smoke+studio&amp;gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7Mg0IARAAGIYDGIAEGIoFMg0IAhAAGIYDGIAEGIoFMg0IAxAAGIYDGIAEGIoFMgYIBBBFGEEyBggFEEUYPDIGCAYQRRhBMgYIBxBFGEHSAQg2OTAyajBqN6gCALACAA&amp;sourceid=chrome&amp;ie=UTF-8#" target="_blank"><em class="italic-text">Google Reviews</em></a></p>
       </div>
+    </div>
+  </div>
+  <div class="section wrapper m100 mockups">
+    <div class="layout-grid content-grid">
+      <div class="content-headline-wrap">
+        <h3>Websites that look good on every screen.</h3>
+      </div>
+    </div>
+<?php
+// Website mock-ups, drawn with CSS (see "Homepage: website mock-ups" in
+// css/style.css). Screenshots live in images/home/mockups/.
+// Delta Capital: a browser and a phone. Hover the browser to scroll the page.
+?>
+    <div class="mockup-pair">
+      <div class="mockup-browser is-scroll">
+        <div class="mockup-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="mockup-screen"><?= image_tag('/images/home/mockups/delta-capital-desktop.jpg', 'The Delta Capital homepage on a desktop screen', '', true, '(max-width: 767px) 100vw, 75vw') ?></div>
+      </div>
+      <div class="mockup-phone">
+        <div class="mockup-screen"><?= image_tag('/images/home/mockups/delta-capital-mobile.jpg', 'The Delta Capital website on a phone', '', true, '240px') ?></div>
+      </div>
+      <p class="mockup-caption">Delta Capital · website</p>
+    </div>
+<?php // New Zealand Green Building Council: two browser windows ?>
+    <div class="mockup-pair is-flipped">
+      <div class="mockup-browser">
+        <div class="mockup-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="mockup-screen"><?= image_tag('/images/home/mockups/nzgbc-home.jpg', 'The New Zealand Green Building Council homepage with its Membership menu open', '', true, '(max-width: 767px) 100vw, 75vw') ?></div>
+      </div>
+      <div class="mockup-browser is-small">
+        <div class="mockup-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="mockup-screen"><?= image_tag('/images/home/mockups/nzgbc-profile.jpg', 'A team profile page on the New Zealand Green Building Council website', '', true, '(max-width: 767px) 50vw, 30vw') ?></div>
+      </div>
+      <p class="mockup-caption">New Zealand Green Building Council · website</p>
     </div>
   </div>
 <?php include __DIR__ . '/includes/footer.php'; ?>
