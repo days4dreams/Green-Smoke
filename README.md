@@ -68,7 +68,7 @@ never published; the file is `content/journal/style-guide.md`).
 | `*italic*` | *italic* |
 | `[words](https://example.com)` | a link (other websites open in a new tab) |
 | `[words](/work)` | a link to a page on your own site |
-| `## Heading` | large heading in Playfair Display |
+| `## Heading` | large heading in Minion Pro |
 | `### Text` | pull quote: big, light statement |
 | `#### Text` | soft, faded subheading |
 | `##### Text` | small heading (used for numbered points) |

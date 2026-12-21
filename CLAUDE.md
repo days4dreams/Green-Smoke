@@ -45,8 +45,10 @@ content files, text styles, images and publishing.
   under its second `---` gets its own page at `/work/{slug}` via
   `templates/work-project.php`; otherwise its card links to `link`, e.g. Behance)
 - URL rules: `.htaccess` (live) and `router.php` (local preview); keep in step
-- Fonts: Open Sans (variable, Light 300 is body text) and Playfair Display,
-  both self-hosted in `fonts/`
+- Fonts, all self-hosted in `fonts/`: Open Sans (variable, Light 300 is body
+  text); Minion Pro Regular and Italic for headings (web licence bought from
+  MyFonts, files trimmed to Latin characters); Playfair Display only for the
+  large decorative ampersand on Pricing, which Lauren prefers.
 
 ## Decisions made
 - Journal category addresses stay `/the-journal/design`, `/business`, `/studio`
@@ -55,5 +57,6 @@ content files, text styles, images and publishing.
   first was Staying Season, December 2026).
 - Webflow code is gone (December 2026): no jQuery or Webflow runtime, no `w-`
   classes or `w-node-` IDs. The only script is `js/site.js` (phone menu).
-- Brand fonts (Minion Pro, Gill Sans) need Adobe Fonts or web licences; not
-  available now.
+- Brand fonts: Minion Pro for headings since December 2026 (web licence from
+  MyFonts). Gill Sans was previewed but not adopted (no web licence); body
+  text stays Open Sans Light.

@@ -33,22 +33,26 @@
   font-weight: 400;
 }
 
+/* Minion Pro: headings. Web licence bought from MyFonts by Green Smoke Studio
+   (December 2026); keep the receipt with the business records.
+   Minion Pro © 2000, 2002, 2004 Adobe Systems Incorporated. All Rights Reserved.
+   size-adjust makes it match the size Playfair Display used to take up. */
 @font-face {
-    font-family: 'Playfair Display Italic';
-    src:
-      local('Playfair Display ') format('woff2'),
-      url('../fonts/playfairdisplay-italic-variablefont_wght-webfont.woff2') format('woff2-variations');
+    font-family: 'Minion Pro';
+    src: url('../fonts/minion-pro-regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    size-adjust: 108%;
+}
+
+@font-face {
+    font-family: 'Minion Pro';
+    src: url('../fonts/minion-pro-italic.woff2') format('woff2');
     font-weight: 400;
     font-style: italic;
-  }
-
-.layout-grid {
-    grid-row-gap: 16px;
-    grid-column-gap: 16px;
-    grid-template-rows: auto;
-    grid-template-columns: 1fr 1fr;
-    grid-auto-columns: 1fr;
-    display: grid
+    font-display: swap;
+    size-adjust: 108%;
 }
 
 .support-grid {
@@ -65,7 +69,7 @@ h1 {
     white-space: normal;
     margin-top: 20px;
     margin-bottom: 25px;
-    font-family: Playfair Display, sans-serif;
+    font-family: 'Minion Pro', serif;
     font-size: 44px;
     font-weight: 400;
     line-height: 52px
@@ -75,7 +79,7 @@ h2 {
     white-space: normal;
     margin-top: 20px;
     margin-bottom: 25px;
-    font-family: Playfair Display, sans-serif;
+    font-family: 'Minion Pro', serif;
     font-size: 42px;
     font-weight: 400;
     line-height: 48px
@@ -220,7 +224,7 @@ blockquote {
 }
 
 .headline-accent {
-    font-family: Playfair Display Italic;
+    font-family: 'Minion Pro', serif;
     font-style: italic;
     font-weight: 400
 }
@@ -3112,7 +3116,7 @@ input:focus-visible {
 
 /* Menu: a little larger, in the serif headline font */
 .navigation-link {
-    font-family: Playfair Display, serif;
+    font-family: 'Minion Pro', serif;
     font-size: 18px;
     font-weight: 400;
     letter-spacing: 0;
@@ -3125,7 +3129,7 @@ input:focus-visible {
 .dash-item h6 {
     opacity: 1;
     text-transform: none;
-    font-family: Playfair Display, serif;
+    font-family: 'Minion Pro', serif;
     font-size: 22px;
     font-weight: 400;
     line-height: 30px;
@@ -3159,7 +3163,7 @@ input:focus-visible {
 
 /* Section headings in the serif, like the brand's headlines */
 h3 {
-    font-family: Playfair Display, serif;
+    font-family: 'Minion Pro', serif;
     font-weight: 400
 }
 
@@ -3246,7 +3250,7 @@ h3 {
 .rates-panel h4 {
     opacity: 1;
     margin-top: 0;
-    font-family: Playfair Display, serif;
+    font-family: 'Minion Pro', serif;
     font-size: 26px;
     line-height: 34px
 }
@@ -3258,7 +3262,7 @@ h3 {
 
 /* The newsletter line in the footer, in the serif */
 .size3-text.size3-full-clear {
-    font-family: Playfair Display, serif
+    font-family: 'Minion Pro', serif
 }
 
 /* Round 2 (after Lauren's preview): smaller menu and subheadings, lighter
@@ -3393,7 +3397,7 @@ h3 {
 }
 
 .hero-latest h5 {
-    font-family: Playfair Display, serif;
+    font-family: 'Minion Pro', serif;
     font-weight: 400
 }
 
@@ -3505,7 +3509,7 @@ h3 {
     z-index: 1;
     top: -86px;
     left: -54px;
-    font-family: Playfair Display, serif;
+    font-family: 'Playfair Display', serif /* kept: Lauren prefers Playfair's ampersand */;
     font-style: italic;
     font-size: 180px;
     line-height: 1;
@@ -3558,7 +3562,7 @@ h3 {
 }
 
 .package-option-name {
-    font-family: Playfair Display, serif;
+    font-family: 'Minion Pro', serif;
     font-size: 19px;
     color: #18181d;
     margin-right: 6px
