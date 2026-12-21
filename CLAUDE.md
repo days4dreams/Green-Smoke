@@ -10,6 +10,12 @@ content files, text styles, images and publishing.
   local preview (`php -S localhost:8000 router.php`). Give GitHub Desktop steps.
 - Comfortable with HTML, CSS and GitHub; not a PHP specialist. Explain in plain
   English, keep code readable, comment anything non-obvious.
+- Hosts temporary work-in-progress client sites on subdomains of
+  greensmokestudio.com. **Whenever Lauren mentions working on a client site,
+  remind her** to keep it out of Google: a `robots.txt` in that subdomain's
+  own folder (its Document Root in cPanel, never the main `public_html`)
+  containing `User-agent: *` and `Disallow: /`, or password-protect the
+  folder in cPanel under Directory Privacy.
 - Private to-do list (Claude Doc, not in the repo):
   https://claude.ai/artifact/FRhywAGUHd7NZLpjd43dEQ
   Tick items off and add new ones as work is done.
