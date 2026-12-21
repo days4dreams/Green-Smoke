@@ -16,7 +16,7 @@ foreach (journal_posts() as $p) {
         <div class="home-hero-content hero2-content">
           <div class="hero-title">
             <h1>Your business deserves to look as <span class="text-span">good</span> as it actually is.</h1>
-            <h5>Meet Green Smoke Studio: your own handy designer in Ponteland, for websites, brands, print and digital.</h5>
+            <h5>Meet Green Smoke Studio: your own handy designer in Ponteland, Northumberland, for websites, brands, print and digital.</h5>
           </div>
           <a href="<?= $latest ? e($latest['url']) : '/the-journal' ?>" class="hero-latest inline-block">
             <div class="hero2-image-collection"></div>

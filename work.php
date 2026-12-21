@@ -11,7 +11,7 @@ if (isset($_GET['slug'])) {
     return;
 }
 
-$title = 'Design and web projects';
+$title = 'Design and web projects from Ponteland, Northumberland';
 $description = 'Websites, branding, print and digital design for businesses in Ponteland, Northumberland and beyond, by Green Smoke Studio.';
 require __DIR__ . '/includes/head.php';
 require_once __DIR__ . '/includes/content.php';
