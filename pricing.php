@@ -9,7 +9,8 @@ $money = function ($amount) {
     return '£' . number_format($amount);
 };
 
-// Example projects come from content/packages/. ?tag=web shows only that tag.
+// Example projects come from content/packages/. ?tag=web shows only that tag,
+// and the page jumps straight to the first matching project (#first-match).
 $allPackages = packages();
 $activeTag = valid_slug($_GET['tag'] ?? '') ? $_GET['tag'] : '';
 $tagNames = [];
@@ -22,7 +23,7 @@ $shownPackages = array_filter($allPackages, function ($p) use ($activeTag) {
     return $activeTag === '' || in_array($activeTag, array_map('tag_slug', $p['tags']), true);
 });
 ?>
-  <div class="wrapper m100-80">
+  <div class="wrapper m100-80 gs-icon-flow">
     <div class="section">
       <div class="layout-grid headline-grid gs-icon-hero">
         <div class="gs-icon-art" aria-hidden="true"></div>
@@ -90,12 +91,13 @@ $shownPackages = array_filter($allPackages, function ($p) use ($activeTag) {
       <div class="full-col package-filters">
         <a href="/pricing#examples" class="package-filter<?= $activeTag === '' ? ' is-active' : '' ?>">All</a>
 <?php foreach ($tagNames as $slug => $name): ?>
-        <a href="/pricing?tag=<?= e($slug) ?>#examples" class="package-filter<?= $activeTag === $slug ? ' is-active' : '' ?>"><?= e($name) ?></a>
+        <a href="/pricing?tag=<?= e($slug) ?>#first-match" class="package-filter<?= $activeTag === $slug ? ' is-active' : '' ?>"><?= e($name) ?></a>
 <?php endforeach; ?>
       </div>
 <?php endif; ?>
-<?php foreach ($shownPackages as $package): ?>
-      <div class="full-col package-rule"><div class="divider"></div></div>
+<?php $first = true; foreach ($shownPackages as $package): ?>
+      <div class="full-col package-rule"<?= ($first && $activeTag !== '') ? ' id="first-match"' : '' ?>><div class="divider"></div></div>
+<?php $first = false; ?>
       <div class="third-col package-name">
         <h2><?= e_italic($package['title']) ?><?= $package['draft'] === true ? ' (Draft)' : '' ?></h2>
 <?php if ($package['options']): ?>

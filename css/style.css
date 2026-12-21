@@ -4774,7 +4774,7 @@ body {
     content: "";
     position: absolute;
     left: -160px;
-    bottom: -260px;
+    bottom: -130px;
     width: 760px;
     height: 570px;
     background: url(../images/gs-icon-white.svg) no-repeat center / contain;
@@ -4841,6 +4841,17 @@ body {
     overflow: clip
 }
 
+/* Pricing only: the big gs runs down behind the next section rather than
+   being cut off (html and body already stop sideways scrolling) */
+.wrapper.gs-icon-flow {
+    overflow-x: clip;
+    overflow-y: visible
+}
+
+.gs-icon-art {
+    z-index: -1
+}
+
 /* Homepage: a "brick" gallery of work under "The right design can
    transform any business". Rows alternate wide | tall, then tall | wide,
    at slightly different heights. Edit the list in index.php. */
@@ -4901,4 +4912,10 @@ body {
     .work-gallery-item img {
         height: auto
     }
+}
+
+/* Pricing: a tag filter jumps to the first matching project; leave a
+   little space above it */
+#first-match {
+    scroll-margin-top: 110px
 }
