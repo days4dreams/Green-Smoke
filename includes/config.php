@@ -28,6 +28,23 @@ $site = [
         'week'     => 1100,  // up to 30 hours
         'deposit'  => 30,    // per cent, to get started
     ],
+    // Business builder (/business-builder): YPTE's side of the joint packages.
+    // Copied from yourpersonaltaxexpert.co.uk/services/plans in December 2026.
+    // Update here if David's plans or prices change.
+    'business_builder' => [
+        'email' => 'david@yourpersonaltaxexpert.co.uk',
+        'plans_url' => 'https://www.yourpersonaltaxexpert.co.uk/services/plans',
+        'plans' => [
+            ['name' => 'Plan *Zero* (MTD)', 'price' => '£60 a month',
+             'text' => 'For self-employed people and landlords with one to three properties, to meet Making Tax Digital.'],
+            ['name' => 'Plan *One*', 'price' => '£140 a month',
+             'text' => 'For businesses that aren’t VAT registered, with a single employee or director. Bookkeeping, year end accounts, Corporation Tax returns and payroll for one.'],
+            ['name' => 'Plan *Two*', 'price' => '£240 a month',
+             'text' => 'For VAT-registered businesses with up to five employees. Adds quarterly VAT returns and pension scheme management.'],
+            ['name' => 'Plan *Three*', 'price' => '£340 a month',
+             'text' => 'For larger businesses with up to ten employees.'],
+        ],
+    ],
     // Places you work, for Google's business details (see includes/head.php).
     'area_served' => ['Ponteland', 'Darras Hall', 'Northumberland', 'Newcastle upon Tyne'],
     // Opening hours for Google, e.g. ['Mo-Fr 09:00-15:00']. Leave empty to show none.
