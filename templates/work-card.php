@@ -5,7 +5,7 @@ $linkAttrs = $external ? ' target="_blank" rel="noopener"' : '';
 ?>
       <div>
 <?php if ($project['link']): ?>
-        <a href="<?= e($project['link']) ?>"<?= $linkAttrs ?> class="blog1-image-wrap work-image-link">
+        <a href="<?= e($project['link']) ?>"<?= $linkAttrs ?> class="card-image-wrap work-image-link">
 <?php if ($project['image']): ?>
           <?= image_tag($project['image'], $project['image_alt'] ?: $project['title'], 'work-card-image') ?>
 <?php else: /* no image yet: a plain block keeps the grid even */ ?>
@@ -14,7 +14,7 @@ $linkAttrs = $external ? ' target="_blank" rel="noopener"' : '';
         </a>
         <a href="<?= e($project['link']) ?>"<?= $linkAttrs ?> class="size4-link"><?= e($project['title']) ?><?= $project['draft'] === true ? ' (Draft)' : '' ?></a>
 <?php else: ?>
-        <div class="blog1-image-wrap">
+        <div class="card-image-wrap">
 <?php if ($project['image']): ?>
           <?= image_tag($project['image'], $project['image_alt'] ?: $project['title'], 'work-card-image') ?>
 <?php else: ?>

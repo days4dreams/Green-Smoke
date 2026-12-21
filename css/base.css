@@ -303,7 +303,6 @@ textarea.form-input {
     }
 }
 
-
 /* Phone and tablet menu, opened by js/site.js. It drops down under the
    header bar, full width, just as the old Webflow menu did. */
 @media screen and (max-width: 991px) {

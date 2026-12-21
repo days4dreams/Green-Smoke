@@ -5,24 +5,24 @@ require __DIR__ . '/includes/head.php';
 require_once __DIR__ . '/includes/content.php';
 ?>
   <div class="section about-hero">
-    <div class="hero4-content-wrap">
-      <div class="layout-grid hero4-grid">
-        <div class="hero4-title-area hero4-title">
+    <div class="photo-hero-wrap">
+      <div class="layout-grid photo-hero-grid">
+        <div class="photo-hero-title-area photo-hero-title">
           <p class="label">About</p>
           <h1>Hello, I’m <em>Lauren</em>.</h1>
           <h5>I’m a designer and developer, and the person behind Green Smoke Studio. I’ve been designing for two decades, and I’m based in Ponteland.</h5>
         </div>
-        <div class="hero4-image-area hero4-image-wrap">
-          <div class="hero4-image about-hero-image" role="img" aria-label="Lauren smiling as she works on a laptop at home"></div>
+        <div class="photo-hero-image-area photo-hero-image-wrap">
+          <div class="photo-hero-image about-hero-image" role="img" aria-label="Lauren smiling as she works on a laptop at home"></div>
         </div>
       </div>
     </div>
   </div>
   <div class="section wrapper about-strip">
-    <div class="layout-grid other4-grid">
+    <div class="layout-grid link-strip-grid">
       <a href="/contact" class="notice-strip-link inline-block">
         <div class="notice-strip-content notification-content">
-          <div class="other4-text"><h5>Two decades of design experience. <u>Say hello to your handy designer</u></h5></div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
+          <div class="link-strip-text"><h5>Two decades of design experience. <u>Say hello to your handy designer</u></h5></div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
         </div>
       </a>
     </div>
@@ -58,35 +58,35 @@ require_once __DIR__ . '/includes/content.php';
         <p>I fit work around family life, which is a privilege, not a pressure. You’ll get honest advice, plain English and no jargon. I’m also a member of Ladies, Wine &amp; Design, and you’ll often find me out running with Ponteland Runners.</p>
         <div class="button-row">
           <a href="/work" class="button-small inline-block">
-            <div class="button-h6">See my work</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
+            <div class="">See my work</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
           </a>
           <a href="/contact" class="button-small inline-block">
-            <div class="button-h6">Say hello</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
+            <div class="">Say hello</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
           </a>
         </div>
       </div>
     </div>
   </div>
   <div class="section wrapper m100">
-    <div class="layout-grid content24-grid">
+    <div class="layout-grid quote-grid">
       <div class="quote-area content-quote"><quote>&quot;Unfailingly kind, friendly and encouraging, infectious in her good humour and enthusiasm, while always producing top-quality work.&quot;</quote></div>
-      <div class="quote-image-area content24-image about-quote-image"></div>
+      <div class="quote-image-area quote-image about-quote-image"></div>
       <div class="quote-list-area">
-        <div class="content24-item-wrap">
+        <div class="quote-item">
           <div class="deco-dot"></div>
           <div>
             <h6>lynsey crofts, cowell&#x27;s garden centre</h6>
             <p>&quot;Lauren is great to work with and has created a fresh, contemporary style for us... we&#x27;re very happy.&quot;<br></p>
           </div>
         </div>
-        <div class="content24-item-wrap">
+        <div class="quote-item">
           <div class="deco-dot"></div>
           <div>
             <h6>laura mace, reverie massage</h6>
             <p>&quot;Lauren&#x27;s eye for detail is second to none. Her great design is holistic and considered.&quot;<br></p>
           </div>
         </div>
-        <div class="content24-item-wrap">
+        <div class="quote-item">
           <div class="deco-dot"></div>
           <div>
             <h6>david keats-croft, SAGE<br></h6>

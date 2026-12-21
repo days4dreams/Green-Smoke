@@ -11,44 +11,44 @@ foreach (journal_posts() as $p) {
 }
 ?>
   <div class="wrapper m0-100">
-    <div class="hero-with-background-wrap hero2-wrap">
-      <div class="layout-grid hero2-grid">
-        <div class="home-hero-content hero2-content">
+    <div class="hero-with-background-wrap home-hero-wrap">
+      <div class="layout-grid home-hero-grid">
+        <div class="home-hero-content home-hero-text">
           <div class="hero-title">
-            <h1>Your business deserves to look as <span class="text-span">good</span> as it actually is.</h1>
+            <h1>Your business deserves to look as <span class="headline-accent">good</span> as it actually is.</h1>
             <h5>Meet Green Smoke Studio: your own handy designer in Ponteland, Northumberland, for websites, brands, print and digital.</h5>
           </div>
           <a href="<?= $latest ? e($latest['url']) : '/the-journal' ?>" class="hero-latest inline-block">
-            <div class="hero2-image-collection"></div>
+            <div class="latest-post-image"></div>
             <div>
               <h5>The Journal</h5>
-              <div class="text-block-12"><?= $latest ? e($latest['title']) : 'A place to share good news stories, updates from the studio and helpful advice on design and web topics.' ?></div>
+              <div class="latest-post-title"><?= $latest ? e($latest['title']) : 'A place to share good news stories, updates from the studio and helpful advice on design and web topics.' ?></div>
             </div>
           </a>
-          <a href="/the-journal" class="button-large hero3-button inline-block">
-            <div class="text-block-5">Browse articles from The Journal</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
+          <a href="/the-journal" class="button-large journal-button inline-block">
+            <div class="journal-button-text">Browse articles from The Journal</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
           </a>
         </div>
         <div class="home-hero-image-col hero-image">
           <a href="/services" class="hero-link-wrap inline-block">
-            <div class="hero2-product-name">Explore services</div><img src="/images/arrow-dark2x.svg" alt="" class="button-arrow">
+            <div class="services-button-text">Explore services</div><img src="/images/arrow-dark2x.svg" alt="" class="button-arrow">
           </a>
         </div>
       </div>
-      <div class="layout-grid hero2-background">
-        <div class="home-hero-image hero2-image"></div>
+      <div class="layout-grid home-hero-backdrop">
+        <div class="home-hero-image home-hero-photo"></div>
       </div>
     </div>
   </div>
   <div class="section wrapper m100">
     <div class="content-grid">
-      <div class="home-intro-left content16-left-column">
-        <div class="content16-headline-wrap">
+      <div class="home-intro-left intro-column">
+        <div class="intro-headline-wrap">
           <h6>Two decades of design experience</h6>
-          <h2>The helpful designer, and <span class="text-span">so much more</span> than just design.</h2>
+          <h2>The helpful designer, and <span class="headline-accent">so much more</span> than just design.</h2>
         </div>
         <a href="/work" class="button-small inline-block">
-          <div class="button-h6">View recent work</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
+          <div class="">View recent work</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
         </a>
       </div>
     <p class="home-intro-right">Whether you’re starting out, refreshing your brand or have a website to sort, I’m here to help. I design and build, and I’ll guide you through the bits around it too: domains, email, booking systems and Google listings.<br><br>There’s no such thing as a silly question. Ask me anything, and I’ll explain it in plain English.</p>
@@ -56,43 +56,43 @@ foreach (journal_posts() as $p) {
   </div>
   <div class="section wrapper m100">
     <div class="content-grid">
-      <div class="whatido-image-area content19-sticky-wrap">
-        <div class="content19-image"></div>
+      <div class="whatido-image-area sticky-image-wrap">
+        <div class="sticky-image"></div>
       </div>
       <div class="whatido-list-area">
-        <div class="content19-items-wrap">
-          <div class="content19-headline-wrap">
+        <div class="dash-list">
+          <div class="dash-list-headline">
             <h3>What I do</h3>
           </div>
-          <div class="content19-item-wrap">
+          <div class="dash-item">
             <div class="deco-dot"></div>
             <div>
               <h6>Websites</h6>
               <p>From a first site to a full refresh, built so you can update it yourself.</p>
             </div>
           </div>
-          <div class="content19-item-wrap">
+          <div class="dash-item">
             <div class="deco-dot"></div>
             <div>
               <h6>User experience (UX)</h6>
               <p>Making your website easier to use, so customers book and buy sooner.</p>
             </div>
           </div>
-          <div class="content19-item-wrap">
+          <div class="dash-item">
             <div class="deco-dot"></div>
             <div>
               <h6>Branding</h6>
               <p>A logo and look that fits who you are, used consistently everywhere.</p>
             </div>
           </div>
-          <div class="content19-item-wrap">
+          <div class="dash-item">
             <div class="deco-dot"></div>
             <div>
               <h6>Print and digital</h6>
               <p>Business cards, flyers, signage, emails and social media posts.</p>
             </div>
           </div>
-          <div class="content19-item-wrap">
+          <div class="dash-item">
             <div class="deco-dot"></div>
             <div>
               <h6>The bits in between</h6>
@@ -101,7 +101,7 @@ foreach (journal_posts() as $p) {
           </div>
         </div>
         <a href="/services" class="button-small inline-block">
-          <div class="button-h6">Explore services</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
+          <div class="">Explore services</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
         </a>
         <p class="pricing-teaser">Pay for what you need: a one-off project, ongoing support or just an hour of my time.</p>
         <a href="/pricing" class="button-text inline-block">

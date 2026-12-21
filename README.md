@@ -172,3 +172,14 @@ The address, email, company number and social links live in
 | `css/`, `js/`, `fonts/`, `images/` | Styles (`base.css` for basics, `style.css` for the design), the menu script `js/site.js`, fonts and images |
 | `dev/` | Tools and checks, not uploaded to the live site |
 | `.github/workflows/` | The automatic publishing set-up |
+
+## Class names
+
+Class names describe what things are, such as `home-hero-text`, `dash-item`
+(a line with the small orange dash), `photo-hero-image`, `link-strip-text` and
+`footer-link`. Two small families use numbers on purpose:
+
+- **Spacing:** `m100-80` on a `wrapper` means 100px of space above and 80px
+  below; `m100` means 100px both; `m0-50` means none above and 50px below.
+- **Text sizes:** `size3-text`, `size4-link` and so on follow the text styles
+  above, with `-full-clear` and similar removing the space around them.

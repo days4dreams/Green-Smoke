@@ -26,17 +26,17 @@ require __DIR__ . '/../includes/head.php';
     </div>
   </div>
   <div class="section wrapper">
-    <div class="layout-grid other4-grid">
+    <div class="layout-grid link-strip-grid">
       <a href="#newsletter" class="notice-strip-link inline-block">
         <div class="notice-strip-content notification-content">
-          <div class="other4-text"><h5>For free advice on easy user experience improvements, join the newsletter</h5></div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
+          <div class="link-strip-text"><h5>For free advice on easy user experience improvements, join the newsletter</h5></div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
         </div>
       </a>
     </div>
   </div>
   <div class="section wrapper m100">
     <div class="layout-grid article-grid">
-      <div class="category-cta cta10-headline-wrap">
+      <div class="category-cta category-cta-wrap">
         <a href="/the-journal" class="button-text inline-block">
           <div class="button-label">The Journal</div><img src="/images/arrow-dark2x.svg" alt="" class="button-arrow"><div class="second-button-label"><?= e($cat['name']) ?></div>
         </a>
