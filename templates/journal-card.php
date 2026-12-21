@@ -4,7 +4,7 @@ $cat = $categories[$post['category']];
 $imageStyle = 'background-image: url(' . e($post['image']) . ')';
 ?>
         <div>
-          <div class="blog1-image-wrap">
+          <div class="card-image-wrap">
             <div class="label inside-label"><?= e($cat['name']) ?><?= $post['draft'] === true ? ' (Draft)' : '' ?></div>
 <?php if ($post['has_page']): ?>
             <a href="<?= e($post['url']) ?>" class="blog-design-image inline-block" style="<?= $imageStyle ?>" role="img" aria-label="<?= e($post['image_alt'] ?: $post['title']) ?>"></a>
@@ -19,7 +19,7 @@ $imageStyle = 'background-image: url(' . e($post['image']) . ')';
 <?php endif; ?>
           <p>By <?= e($post['author']) ?></p>
           <p class="blog"><?= e($post['summary']) ?></p>
-          <div class="blog1-button-wrap">
+          <div class="card-button-wrap">
 <?php if ($post['has_page']): ?>
             <a href="<?= e($post['url']) ?>" class="button-small inline-block">
               <div class="button-label">Read article</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">

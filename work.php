@@ -31,15 +31,15 @@ $tagsInUse = array_filter($workTags, function ($tag) use ($usedTags) {
 ?>
   <div class="section">
   <div class="wrapper m0-100">
-    <div class="layout-grid hero3">
-      <div class="work-hero-content hero3-content">
+    <div class="layout-grid page-hero">
+      <div class="work-hero-content page-hero-text">
         <div class="label">work</div>
         <h1>Two decades of design</h1>
         <h5>I craft beautiful goods and services for businesses and individuals. I work across print and digital design, web and user experience.</h5>
       </div>
-      <div class="work-hero-image hero3-image"></div>
-      <a href="#projects" class="work-hero-button button-large hero2-button inline-block">
-        <div class="text-block-7">Jump to selected work</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
+      <div class="work-hero-image page-hero-image"></div>
+      <a href="#projects" class="work-hero-button button-large hero-button inline-block">
+        <div class="work-button-text">Jump to selected work</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
       </a>
     </div>
   </div>
@@ -48,8 +48,8 @@ $tagsInUse = array_filter($workTags, function ($tag) use ($usedTags) {
   <div class="section wrapper m100">
     <div class="layout-grid content-grid">
       <div class="work-intro-heading"><h2 class="heading-large">A hop, skip and jump through <em>the world</em> of design.</h2></div>
-      <div class="work-intro-text content22-content-wrap">
-        <div class="content22-text-wrap">
+      <div class="work-intro-text work-intro-wrap">
+        <div class="work-intro-text-wrap">
           <p>After studying Graphic Design at Northumbria University, my first role took me to the wonderful Northern Print studios in Newcastle&#x27;s Ouseburn. After a hop to publishing house Living North, a skip to web design and development with SaaS provider Sage and rather large jump into freelance and two years in New Zealand, it&#x27;s safe to say I&#x27;ve worked my way around the (design) world. It&#x27;s provided a well rounded, insightful look into a variety of businesses, cultures and contracts.</p>
         </div>
         <div>
@@ -62,7 +62,7 @@ $tagsInUse = array_filter($workTags, function ($tag) use ($usedTags) {
   </div>
   <div class="section wrapper m100" id="projects">
     <div class="work-container">
-    <div class="blog1-headline-wrap">
+    <div class="list-headline-wrap">
       <h4>Selected work</h4>
       <h3>Studio work</h3>
     </div>
@@ -78,39 +78,39 @@ $tagsInUse = array_filter($workTags, function ($tag) use ($usedTags) {
       <p>No projects with this tag yet. <a href="/work#projects">See all projects</a>.</p>
 <?php endif; ?>
     </div>
-    <div class="content1-quote-wrap">
+    <div class="work-quote-wrap">
       <div class="content-quote"><quote>“Always able to offer advice, inspiration or technical guidance. Lauren is <em>patient</em>, <em>kind</em> and <em>talented</em>.”</quote></div>
       <h6>EMILY CULYER - DEPARTMENT FOR EDUCATION</h6>
     </div>
     </div>
   </div>
   <div class="section wrapper m100">
-    <div class="layout-grid content14-grid">
-      <a href="https://www.behance.net/greensmokestudio" target="_blank" class="work-image-1 content14-image content14-image1 inline-block"></a>
-      <a href="https://www.behance.net/greensmokestudio" target="_blank" class="work-image-2 content14-image content14-image2 inline-block"></a>
-      <a href="https://www.behance.net/greensmokestudio" target="_blank" class="work-image-3 content14-image content14-image3 inline-block"></a>
+    <div class="layout-grid work-photo-grid">
+      <a href="https://www.behance.net/greensmokestudio" target="_blank" class="work-image-1 work-photo work-photo-1 inline-block"></a>
+      <a href="https://www.behance.net/greensmokestudio" target="_blank" class="work-image-2 work-photo work-photo-2 inline-block"></a>
+      <a href="https://www.behance.net/greensmokestudio" target="_blank" class="work-image-3 work-photo work-photo-3 inline-block"></a>
     </div>
   </div>
   <div class="section wrapper m100">
-    <div class="layout-grid content24-grid">
+    <div class="layout-grid quote-grid">
       <div class="quote-area content-quote"><quote>&quot;Unfailingly kind, friendly and encouraging, infectious in her good humour and enthusiasm, while always producing top-quality work.&quot;</quote></div>
-      <div class="quote-image-area content24-image"></div>
+      <div class="quote-image-area quote-image"></div>
       <div class="quote-list-area">
-        <div class="content24-item-wrap">
+        <div class="quote-item">
           <div class="deco-dot"></div>
           <div>
             <h6>lynsey crofts, cowell&#x27;s garden centre</h6>
             <p>&quot;Lauren is great to work with and has created a fresh, contemporary style for us... we&#x27;re very happy.&quot;<br></p>
           </div>
         </div>
-        <div class="content24-item-wrap">
+        <div class="quote-item">
           <div class="deco-dot"></div>
           <div>
             <h6>laura mace, reverie massage</h6>
             <p>&quot;Lauren&#x27;s eye for detail is second to none. Her great design is holistic and considered.&quot;<br></p>
           </div>
         </div>
-        <div class="content24-item-wrap">
+        <div class="quote-item">
           <div class="deco-dot"></div>
           <div>
             <h6>david keats-croft, SAGE<br></h6>

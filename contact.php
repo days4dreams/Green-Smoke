@@ -17,15 +17,15 @@ require __DIR__ . '/includes/head.php';
   </div>
   <div class="section">
     <div class="divider"></div>
-    <div class="layout-grid content23-grid">
-      <div class="contact-address content23-item-wrap">
-        <div class="content23-item">
+    <div class="layout-grid two-column-grid">
+      <div class="contact-address contact-column">
+        <div class="contact-column-inner">
           <h3>Registered Address</h3>
           <p><?= implode('<br>', array_map('e', $site['address'])) ?></p>
         </div>
       </div>
-      <div class="contact-details content23-item-wrap">
-        <div class="content23-item">
+      <div class="contact-details contact-column">
+        <div class="contact-column-inner">
           <h3>Contact details</h3>
 <?php
 // Each line: heading, link, and the text shown. Links live in includes/config.php.

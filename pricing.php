@@ -41,19 +41,19 @@ $shownPackages = array_filter($allPackages, function ($p) use ($activeTag) {
       <div class="ways-text">
         <h3>Ways we can work together</h3>
         <div class="ways-list">
-          <div class="content19-item-wrap"><div class="deco-dot"></div><div>
+          <div class="dash-item"><div class="deco-dot"></div><div>
           <h6>A one-off project</h6>
           <p>A website, a brand, a set of flyers. We agree what’s included, then I get to work.</p>
         </div></div>
-          <div class="content19-item-wrap"><div class="deco-dot"></div><div>
+          <div class="dash-item"><div class="deco-dot"></div><div>
           <h6>Your in-house designer</h6>
           <p>A set number of days each month for whatever comes up: print, social media, emails, website updates.</p>
         </div></div>
-          <div class="content19-item-wrap"><div class="deco-dot"></div><div>
+          <div class="dash-item"><div class="deco-dot"></div><div>
           <h6>An extra pair of hands</h6>
           <p>Busy spell? I can slot into your team or project for as long as you need.</p>
         </div></div>
-          <div class="content19-item-wrap"><div class="deco-dot"></div><div>
+          <div class="dash-item"><div class="deco-dot"></div><div>
           <h6>Help to do it yourself</h6>
           <p>I set you up with templates and guidelines, show you how to use them, and I’m here if you get stuck.</p>
         </div></div>
@@ -137,24 +137,24 @@ $shownPackages = array_filter($allPackages, function ($p) use ($activeTag) {
         <h3>What happens next</h3>
       </div>
       <div class="half-col">
-        <div class="content19-item-wrap"><div class="deco-dot"></div><div>
+        <div class="dash-item"><div class="deco-dot"></div><div>
           <h6>1. Say hello</h6>
           <p>Email me, or message me on Instagram or Facebook.</p>
         </div></div>
-        <div class="content19-item-wrap"><div class="deco-dot"></div><div>
+        <div class="dash-item"><div class="deco-dot"></div><div>
           <h6>2. Let’s chat</h6>
           <p>A coffee if you’re local (Ponteland, Darras Hall and nearby), or a call. I’ll ask what you want to achieve, your budget and your timings.</p>
         </div></div>
-        <div class="content19-item-wrap"><div class="deco-dot"></div><div>
+        <div class="dash-item"><div class="deco-dot"></div><div>
           <h6>3. Your proposal</h6>
           <p>A clear, plain-English plan with what’s included, how long it takes and what it costs.</p>
         </div></div>
-        <div class="content19-item-wrap"><div class="deco-dot"></div><div>
+        <div class="dash-item"><div class="deco-dot"></div><div>
           <h6>4. We begin</h6>
           <p>A <?= e($rates['deposit']) ?>% deposit or an agreed monthly payment plan, and we’re off.</p>
         </div></div>
         <a href="/contact" class="button-small inline-block">
-          <div class="button-h6">Say hello</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
+          <div class="">Say hello</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
         </a>
       </div>
     </div>
