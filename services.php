@@ -22,7 +22,7 @@ require __DIR__ . '/includes/head.php';
     <div class="w-layout-grid other4-grid">
       <a href="#wf-form-Email" id="w-node-_3d2e9364-dd97-e53d-5ab2-099447c724c3-47c724c1" class="w-inline-block">
         <div id="w-node-_3d2e9364-dd97-e53d-5ab2-099447c724c4-47c724c1" class="notification-content">
-          <div class="other4-text"><h5>For free advice on easy user experience improvements. Join the newsletter</h5></div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
+          <div class="other4-text"><h5>For free advice on easy user experience improvements, <u>join the newsletter</u>.</h5></div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
         </div>
       </a>
     </div>
@@ -68,18 +68,18 @@ require __DIR__ . '/includes/head.php';
       </div>
     </div>
   </div>
-  <div class="section wrapper m100">
+  <div class="section cream-band">
     <div class="content-grid">
-      <div class="half-col">
+      <div class="third-col">
         <h3>So much more than <em>just design</em></h3>
-        <p>The bits that sit around design can be the trickiest. I can help with:</p>
+        <p>The bits that sit around design can be the trickiest.</p>
       </div>
-      <div class="half-col">
-        <div class="content19-item-wrap"><div class="deco-dot"></div><p>Domains and hosting (think of your domain as your plot, and hosting as the council tax)</p></div>
-        <div class="content19-item-wrap"><div class="deco-dot"></div><p>Business email</p></div>
-        <div class="content19-item-wrap"><div class="deco-dot"></div><p>Booking and shop platforms</p></div>
-        <div class="content19-item-wrap"><div class="deco-dot"></div><p>Your Google Business Profile</p></div>
-        <div class="content19-item-wrap"><div class="deco-dot"></div><p>How much to write, and which pictures to use</p></div>
+      <div class="two-thirds-col">
+        <div class="content19-item-wrap"><div class="deco-dot"></div><p>Buying, configuring or just figuring out domains and hosting (think of your domain as your plot, and hosting as the council tax)</p></div>
+        <div class="content19-item-wrap"><div class="deco-dot"></div><p>Setting up business email, with as many inboxes as you need, and handling things like forwarding mail or getting it working on your phone. I’m here to help.</p></div>
+        <div class="content19-item-wrap"><div class="deco-dot"></div><p>Choosing and integrating booking platforms and online shops, and processing customer data. I’m here for you.</p></div>
+        <div class="content19-item-wrap"><div class="deco-dot"></div><p>Making your website search engine and AI engine friendly, from Google Business Profiles to structured page markup</p></div>
+        <div class="content19-item-wrap"><div class="deco-dot"></div><p>How much to write, and which pictures to use. I’ll help you structure what you want to say, and how best to say it.</p></div>
         <div class="content19-item-wrap"><div class="deco-dot"></div><p>Connecting the dots: payment providers, automated emails, marketing and more</p></div>
         <a href="/pricing" class="button-small w-inline-block">
           <div class="button-h6">See prices and ways to work together</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">

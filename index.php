@@ -115,12 +115,25 @@ foreach (journal_posts() as $p) {
       <div id="w-node-_4a2cdaf8-cedc-8e5b-f623-3241689f6ac9-e38d26fc" class="content-headline-wrap">
         <h3>The right design can transform any business.</h3>
       </div>
-      <div id="w-node-_4a2cdaf8-cedc-8e5b-f623-3241689f6acc-e38d26fc" class="image-wrap">
-        <div class="content-image"></div>
-      </div>
-      <div id="w-node-_4a2cdaf8-cedc-8e5b-f623-3241689f6ace-e38d26fc" class="image-wrap">
-        <div class="content-image2"></div>
-      </div>
+    </div>
+    <div class="work-gallery">
+<?php
+// A "brick" gallery of recent work. Each line: image file in
+// images/home/gallery/, its description, and its shape (wide, tall or square).
+$gallery = [
+    ['staying-season-guides', 'Guide pages designed for the Staying Season holiday homes websites', 'wide'],
+    ['invitation-suite', 'A dark green wedding invitation suite with white script lettering', 'tall'],
+    ['waiheke-marina-brand', 'Brand and design system pages for Waiheke Marina', 'wide'],
+    ['invitation-rsvp', 'Close-up of a printed wedding RSVP card', 'tall'],
+    ['hawkes-bay-suzuki-website', 'Website design for Hawke’s Bay Suzuki on desktop and mobile', 'wide'],
+    ['save-the-date', 'A black save the date card with white serif lettering', 'tall'],
+    ['sage-design-system', 'Design system components created for Sage', 'wide'],
+    ['wedding-stationery', 'Wedding stationery and envelopes with vintage stamps', 'tall'],
+];
+foreach ($gallery as [$file, $alt, $shape]):
+?>
+      <div class="work-gallery-item is-<?= e($shape) ?>"><?= image_tag("/images/home/gallery/$file.jpg", $alt, '', true, '(max-width: 767px) 100vw, 60vw') ?></div>
+<?php endforeach; ?>
     </div>
   </div>
   <div class="section reviews-band">

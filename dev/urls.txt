@@ -14,3 +14,4 @@
 /the-journal/design/design-for-all
 /the-journal/business/have-you-considered-recognition
 /work/staying-season
+/pricing?tag=web

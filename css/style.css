@@ -4503,3 +4503,486 @@ h3 {
     opacity: 1;
     color: #18181d
 }
+
+/* ------------------------------------------------------------------
+   Round 5 (December 2026): Pricing, Services, About and Contact
+   ------------------------------------------------------------------ */
+
+/* Menu a touch smaller again */
+.navigation-link {
+    font-size: 15px
+}
+
+/* One-third / two-thirds columns on the 12-column content-grid */
+.third-col {
+    grid-column: 1 / 5
+}
+
+.two-thirds-col {
+    grid-column: 5 / 13
+}
+
+.full-col {
+    grid-column: 1 / -1
+}
+
+/* The big "gs" icon, in light green, top right of a page header
+   (Pricing and Contact) */
+.gs-icon-hero {
+    position: relative
+}
+
+.gs-icon-art {
+    position: absolute;
+    top: -40px;
+    right: -20px;
+    width: 400px;
+    height: 300px;
+    background: url(../images/gs-icon-light.svg) no-repeat center / contain;
+    pointer-events: none
+}
+
+.gs-icon-hero > div:not(.gs-icon-art) {
+    position: relative;
+    z-index: 1
+}
+
+/* Pricing, "Ways we can work together": heading and list across two
+   thirds on the left, the photo in the right third with a large serif
+   ampersand over its top left corner */
+.ways-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-column-gap: 36px;
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: start
+}
+
+.ways-text {
+    grid-column: 1 / 9
+}
+
+.ways-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column-gap: 36px;
+    margin-top: 40px
+}
+
+.ways-image-wrap {
+    grid-column: 9 / 13;
+    position: relative;
+    margin-top: 40px
+}
+
+.ways-image {
+    min-height: 460px;
+    background: url(../images/lauren-cafe.jpg) 50% 35% / cover no-repeat
+}
+
+.ways-ampersand {
+    position: absolute;
+    z-index: 1;
+    top: -86px;
+    left: -54px;
+    font-family: Playfair Display, serif;
+    font-style: italic;
+    font-size: 180px;
+    line-height: 1;
+    color: var(--pond-moss)
+}
+
+/* "My rates" and "What happens next": the whole band is one solid colour */
+.rates-band {
+    background-color: var(--site-cream);
+    padding: 90px 5%
+}
+
+.rates-band .content-grid {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto
+}
+
+.rates-band .rates-panel {
+    background: none;
+    padding: 0
+}
+
+/* Example projects: a full-width rule above each one, smaller serif
+   headings, options and tags */
+.package-rule {
+    margin-top: 40px
+}
+
+.package-rule .divider {
+    background-color: var(--pond-moss);
+    opacity: .5
+}
+
+.half-col.package-name,
+.half-col.package-text,
+.third-col.package-name,
+.two-thirds-col.package-text {
+    margin-top: 0
+}
+
+.package-name h2 {
+    margin-top: 0;
+    font-size: 30px;
+    line-height: 38px
+}
+
+.package-option {
+    margin-bottom: 4px
+}
+
+.package-option-name {
+    font-family: Playfair Display, serif;
+    font-size: 19px;
+    color: #18181d;
+    margin-right: 6px
+}
+
+.package-option .package-details {
+    display: inline
+}
+
+.package-tags {
+    margin-top: 14px;
+    font-size: 11px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--pond-moss)
+}
+
+.package-example a,
+.package-example strong {
+    font-weight: 600
+}
+
+.package-example-note {
+    font-style: italic;
+    margin-top: -6px
+}
+
+.package-filters {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 30px
+}
+
+.package-filter {
+    font-size: 11px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #18181d;
+    border: 1px solid rgba(24, 24, 29, .15);
+    padding: 8px 16px
+}
+
+.package-filter:hover,
+.package-filter.is-active {
+    background-color: var(--cut-grass);
+    border-color: var(--cut-grass);
+    color: #fff
+}
+
+/* Services and About: a shorter header */
+.hero4-content-wrap {
+    min-height: 640px
+}
+
+/* The newsletter strip: only "Join the newsletter" is underlined */
+.other4-text {
+    text-decoration: none
+}
+
+.other4-text u {
+    text-decoration: underline
+}
+
+/* Services, "So much more than just design": cream band, heading in the
+   left third, the list across the right two thirds */
+.cream-band {
+    background-color: var(--site-cream);
+    padding: 90px 5%
+}
+
+/* About: the strip under the header is mid green, like the homepage */
+.section.wrapper.about-strip {
+    background-color: var(--pond-moss)
+}
+
+.about-strip .notification-content {
+    background-color: var(--pond-moss)
+}
+
+.about-hero-image {
+    background-image: url(../images/lauren-about.jpg);
+    background-position: 50% 30%
+}
+
+@media screen and (max-width: 991px) {
+    .third-col,
+    .two-thirds-col {
+        grid-column: 1 / -1
+    }
+    .gs-icon-art {
+        width: 260px;
+        height: 200px;
+        opacity: .6
+    }
+    .ways-grid {
+        grid-column-gap: 16px
+    }
+    .ways-text {
+        grid-column: 1 / -1
+    }
+    .ways-image-wrap {
+        grid-column: 3 / 11;
+        margin-top: 80px;
+        margin-bottom: 20px
+    }
+    .rates-band,
+    .cream-band {
+        padding: 60px 5%
+    }
+    .hero4-content-wrap {
+        min-height: 0
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .gs-icon-art {
+        width: 180px;
+        height: 140px;
+        top: -20px;
+        right: 0;
+        opacity: .5
+    }
+    .ways-list {
+        grid-template-columns: 1fr
+    }
+    .ways-image-wrap {
+        grid-column: 2 / -1
+    }
+    .ways-ampersand {
+        font-size: 130px;
+        top: -64px;
+        left: -30px
+    }
+    .package-name h2 {
+        font-size: 26px;
+        line-height: 34px
+    }
+}
+
+.two-thirds-col > .button-small {
+    display: inline-flex;
+    margin-top: 16px
+}
+
+/* About: keep the smoke behind the header only, under the text */
+.about-hero .hero4-content-wrap {
+    position: relative
+}
+
+.about-hero::before {
+    bottom: 0;
+    top: 0
+}
+
+/* About: a different photo beside the kind words than in the header */
+.about-quote-image {
+    background-image: url(../images/lauren-coffee.jpg);
+    background-position: 50% 30%
+}
+
+.other4-grid > a {
+    text-decoration: none
+}
+
+/* ------------------------------------------------------------------
+   Round 6 (December 2026)
+   ------------------------------------------------------------------ */
+
+/* Large shapes may run off the side of the page without a sideways scroll */
+html,
+body {
+    overflow-x: clip
+}
+
+/* The gs icon in page headers: lighter, much larger, more abstract */
+.gs-icon-art {
+    top: -140px;
+    right: -320px;
+    width: 900px;
+    height: 680px
+}
+
+/* "Kind words" on the homepage: the gs watermark bigger and fainter */
+.reviews-band::before {
+    right: -280px;
+    width: 1100px;
+    height: 820px;
+    opacity: .09
+}
+
+/* Pricing: the ampersand in beige, upright */
+.ways-ampersand {
+    font-style: normal;
+    color: var(--stone-ground)
+}
+
+/* A little more room between the one-third and two-thirds columns */
+.two-thirds-col {
+    padding-left: 48px
+}
+
+/* Example projects: two options sit closer together, and the times and
+   prices are in a lighter weight */
+.package-option {
+    margin-bottom: 0;
+    line-height: 30px
+}
+
+.package-details {
+    font-weight: 300
+}
+
+/* "What happens next": a large white gs, cut off at the bottom left */
+.next-band {
+    position: relative;
+    overflow: hidden
+}
+
+.next-band::before {
+    content: "";
+    position: absolute;
+    left: -160px;
+    bottom: -260px;
+    width: 760px;
+    height: 570px;
+    background: url(../images/gs-icon-white.svg) no-repeat center / contain;
+    pointer-events: none
+}
+
+.next-band .content-grid {
+    position: relative
+}
+
+/* Homepage: the Journal card a further step lighter */
+.hero-latest {
+    background-color: #bac1a5
+}
+
+.hero-latest:hover {
+    background-color: #adb596
+}
+
+/* Homepage "What I do": the heading starts level with the top of the photo */
+.content19-headline-wrap h3 {
+    margin-top: 0
+}
+
+@media screen and (max-width: 991px) {
+    .two-thirds-col {
+        padding-left: 0
+    }
+    .gs-icon-art {
+        top: -80px;
+        right: -200px;
+        width: 560px;
+        height: 420px;
+        opacity: 1
+    }
+    .reviews-band::before {
+        width: 640px;
+        height: 480px;
+        right: -220px
+    }
+    .next-band::before {
+        width: 480px;
+        height: 360px;
+        left: -120px;
+        bottom: -180px
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .gs-icon-art {
+        top: -60px;
+        right: -160px;
+        width: 400px;
+        height: 300px;
+        opacity: 1
+    }
+}
+
+/* Crop the big header icon at the edges of its own block */
+.wrapper:has(.gs-icon-hero) {
+    overflow: clip
+}
+
+/* Homepage: a "brick" gallery of work under "The right design can
+   transform any business". Rows alternate wide | tall, then tall | wide,
+   at slightly different heights. Edit the list in index.php. */
+.work-gallery {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: 440px;
+    grid-auto-flow: dense;
+    gap: 16px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 48px auto 0
+}
+
+.work-gallery-item {
+    overflow: hidden;
+    background-color: var(--site-cream)
+}
+
+.work-gallery-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s ease
+}
+
+.work-gallery-item:hover img {
+    transform: scale(1.03)
+}
+
+/* Rows 1 and 3: wide on the left, tall on the right */
+.work-gallery-item:nth-child(4n+1) { grid-column: 1 / 8 }
+.work-gallery-item:nth-child(4n+2) { grid-column: 8 / 13 }
+/* Rows 2 and 4: tall on the left, wide on the right */
+.work-gallery-item:nth-child(4n+3) { grid-column: 6 / 13 }
+.work-gallery-item:nth-child(4n+4) { grid-column: 1 / 6 }
+
+@media screen and (max-width: 767px) {
+    .work-gallery {
+        grid-template-columns: 1fr 1fr;
+        grid-auto-rows: auto;
+        gap: 10px;
+        margin-top: 30px
+    }
+    .work-gallery-item:nth-child(n) {
+        grid-column: auto
+    }
+    .work-gallery-item.is-wide {
+        grid-column: 1 / -1
+    }
+    .work-gallery-item img {
+        height: auto
+    }
+}

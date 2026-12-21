@@ -232,12 +232,37 @@ function packages()
 {
     $list = [];
     foreach (content_files('packages') as $slug => $path) {
-        [$meta, $body] = read_content_file($path);
+        [$meta, $body] = read_content_file($path, ['tags']);
         $package = $meta + ['title' => $slug, 'details' => '', 'order' => 99,
-            'example' => '', 'example_link' => '', 'draft' => false];
+            'tags' => [], 'link' => '', 'link_text' => '', 'draft' => false];
         if ($package['draft'] === true && !is_local_preview()) {
             continue;
         }
+
+        // Options: option_1 + option_1_details, option_2 ... (up to six).
+        // A package with no options shows its single "details" line instead.
+        $package['options'] = [];
+        for ($n = 1; $n <= 6; $n++) {
+            if (!empty($meta["option_$n"])) {
+                $package['options'][] = ['name' => $meta["option_$n"],
+                    'details' => $meta["option_{$n}_details"] ?? ''];
+            }
+        }
+
+        // Examples: example (+ _link, _label, _note), then example_2 ... example_4.
+        $package['examples'] = [];
+        for ($n = 1; $n <= 4; $n++) {
+            $key = $n === 1 ? 'example' : "example_$n";
+            if (!empty($meta[$key]) && $meta[$key] !== true) {
+                $package['examples'][] = [
+                    'name' => $meta[$key],
+                    'link' => is_string($meta["{$key}_link"] ?? '') ? ($meta["{$key}_link"] ?? '') : '',
+                    'label' => is_string($meta["{$key}_label"] ?? '') ? ($meta["{$key}_label"] ?? '') : '',
+                    'note' => is_string($meta["{$key}_note"] ?? '') ? ($meta["{$key}_note"] ?? '') : '',
+                ];
+            }
+        }
+
         $package['slug'] = $slug;
         $package['body'] = $body;
         $list[] = $package;
@@ -246,6 +271,12 @@ function packages()
         return (int) $a['order'] <=> (int) $b['order'];
     });
     return $list;
+}
+
+/** Escape text, then turn *words* into italics: "Brand *light*" -> Brand <em>light</em>. */
+function e_italic($text)
+{
+    return preg_replace('/\*([^*]+)\*/', '<em>$1</em>', e($text));
 }
 
 /** "Web Design" -> "web-design", for filter addresses like /work?tag=web-design */
