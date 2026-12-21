@@ -11,6 +11,7 @@ $pages = [
     '/work',
     '/services',
     '/pricing',
+    '/business-builder',
     '/about',
     '/contact',
     '/privacy-policy',
