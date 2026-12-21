@@ -9,7 +9,7 @@ require __DIR__ . '/includes/head.php';
         <div class="hero4-title-area hero4-title">
           <div class="label">Services</div>
           <h1>Your own <em>handy</em> designer.</h1>
-          <h5>I design and build websites, brands, print and digital marketing for small businesses. And because I’m a developer too, I can help with the techy bits behind the scenes. I’m based in Ponteland, and love working locally.</h5>
+          <h5>I design and build websites, brands, print and digital marketing for small businesses. And because I’m a developer too, I can help with the techy bits behind the scenes. I’m based in Ponteland, and love working with local businesses, from Darras Hall to Newcastle.</h5>
         </div>
         <div class="hero4-image-area hero4-image-wrap">
           <div class="hero4-image"></div>
