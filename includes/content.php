@@ -151,10 +151,11 @@ function work_projects()
 {
     $projects = [];
     foreach (content_files('work') as $slug => $path) {
-        [$meta, $body] = read_content_file($path, ['tags']);
+        [$meta, $body] = read_content_file($path, ['tags', 'scope']);
         $project = $meta + [
             'title' => $slug, 'client' => '', 'year' => '', 'tags' => [], 'summary' => '',
             'image' => '', 'image_alt' => '', 'link' => '', 'website' => '',
+            'location' => '', 'scope' => [],
             'featured' => false, 'draft' => false,
         ];
         if ($project['draft'] === true && !is_local_preview()) {

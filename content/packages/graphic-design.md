@@ -8,7 +8,7 @@ option_1_details: 3 days · £780
 option_2: Design for print
 option_2_details: 3 hours · £135
 example: Pamoja Audit
-example_link:
+example_link: /work/pamoja-audit
 example_label: check-up
 example_2: Coming soon
 example_2_link:

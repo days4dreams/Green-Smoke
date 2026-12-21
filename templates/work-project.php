@@ -24,11 +24,17 @@ $websites = array_filter(array_map('trim', explode(',', (string) $project['websi
 <?php if ($project['client']): ?>
             <div><dt>Client</dt><dd><?= e($project['client']) ?></dd></div>
 <?php endif; ?>
+<?php if ($project['location']): ?>
+            <div><dt>Location</dt><dd><?= e($project['location']) ?></dd></div>
+<?php endif; ?>
 <?php if ($project['year']): ?>
             <div><dt>Year</dt><dd><?= e($project['year']) ?></dd></div>
 <?php endif; ?>
 <?php if ($project['tags']): ?>
             <div><dt>Services</dt><dd><?= e(implode(', ', $project['tags'])) ?></dd></div>
+<?php endif; ?>
+<?php if ($project['scope']): ?>
+            <div class="project-scope"><dt>Project scope</dt><dd><ul><?php foreach ($project['scope'] as $item): ?><li><?= e($item) ?></li><?php endforeach; ?></ul></dd></div>
 <?php endif; ?>
 <?php if ($websites): ?>
             <div><dt>Visit</dt><dd><?php foreach ($websites as $i => $url): ?><?= $i ? '<br>' : '' ?><a href="<?= e($url) ?>" target="_blank" rel="noopener"><?= e(preg_replace('#^https?://(www\.)?#', '', rtrim($url, '/'))) ?></a><?php endforeach; ?></dd></div>
