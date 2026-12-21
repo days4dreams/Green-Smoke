@@ -24,8 +24,8 @@ $shownPackages = array_filter($allPackages, function ($p) use ($activeTag) {
 ?>
   <div class="wrapper m100-80">
     <div class="section">
-      <div class="w-layout-grid headline-grid pricing-hero">
-        <div class="pricing-hero-art" aria-hidden="true"></div>
+      <div class="w-layout-grid headline-grid gs-icon-hero">
+        <div class="gs-icon-art" aria-hidden="true"></div>
         <div id="w-node-_5a48a308-2426-3bd2-d7b0-9b78e8791812-1936834c">
           <p class="label">Pricing</p>
           <h1>Working together: <em>flexible</em>, and built around you.</h1>
@@ -37,11 +37,9 @@ $shownPackages = array_filter($allPackages, function ($p) use ($activeTag) {
 
   <div class="section wrapper m100">
     <div class="ways-grid">
-      <div class="ways-intro">
+      <div class="ways-text">
         <h3>Ways we can work together</h3>
-      </div>
-      <div class="ways-image" role="img" aria-label="Lauren, the designer behind Green Smoke Studio"></div>
-      <div class="ways-list">
+        <div class="ways-list">
           <div class="content19-item-wrap"><div class="deco-dot"></div><div>
           <h6>A one-off project</h6>
           <p>A website, a brand, a set of flyers. We agree what’s included, then I get to work.</p>
@@ -58,17 +56,22 @@ $shownPackages = array_filter($allPackages, function ($p) use ($activeTag) {
           <h6>Help to do it yourself</h6>
           <p>I set you up with templates and guidelines, show you how to use them, and I’m here if you get stuck.</p>
         </div></div>
+        </div>
+      </div>
+      <div class="ways-image-wrap">
+        <span class="ways-ampersand" aria-hidden="true">&amp;</span>
+        <div class="ways-image" role="img" aria-label="Lauren, the designer behind Green Smoke Studio"></div>
       </div>
     </div>
   </div>
 
   <div class="section rates-band">
     <div class="content-grid">
-      <div class="half-col">
+      <div class="third-col">
         <h3>My rates</h3>
-        <p>Managing cash flow and finding the money to start up or scale up isn’t always easy. Pay a <?= e($rates['deposit']) ?>% deposit and the balance on completion, or split the cost of bigger projects with a monthly payment plan.</p>
+        <p>Finding the money to start up or scale up isn’t always easy. Choose to pay a <?= e($rates['deposit']) ?>% deposit, or split the cost of bigger projects with a monthly payment plan.</p>
       </div>
-      <div class="half-col">
+      <div class="two-thirds-col rates-panel">
         <h4><?= e($money($rates['hour'])) ?> an hour</h4>
         <h4><?= e($money($rates['day'])) ?> a day <span class="rate-note">(for up to 7 hours)</span></h4>
         <h4><?= e($money($rates['week'])) ?> a week <span class="rate-note">(for up to 30 hours)</span></h4>
@@ -79,10 +82,8 @@ $shownPackages = array_filter($allPackages, function ($p) use ($activeTag) {
 
   <div class="section wrapper m100" id="examples">
     <div class="content-grid">
-      <div class="half-col">
+      <div class="third-col">
         <h3>Example projects</h3>
-      </div>
-      <div class="half-col">
         <p>These are real projects, to give you an idea. Yours will be shaped around what you need.</p>
       </div>
 <?php if ($tagNames): ?>
@@ -94,8 +95,8 @@ $shownPackages = array_filter($allPackages, function ($p) use ($activeTag) {
       </div>
 <?php endif; ?>
 <?php foreach ($shownPackages as $package): ?>
-      <div class="half-col package-name">
-        <div class="divider"></div>
+      <div class="full-col package-rule"><div class="divider"></div></div>
+      <div class="third-col package-name">
         <h2><?= e_italic($package['title']) ?><?= $package['draft'] === true ? ' (Draft)' : '' ?></h2>
 <?php if ($package['options']): ?>
 <?php foreach ($package['options'] as $option): ?>
@@ -108,8 +109,7 @@ $shownPackages = array_filter($allPackages, function ($p) use ($activeTag) {
         <div class="package-tags"><?= e(implode(' · ', $package['tags'])) ?></div>
 <?php endif; ?>
       </div>
-      <div class="half-col package-text">
-        <div class="divider"></div>
+      <div class="two-thirds-col package-text">
         <?= markdown($package['body']) ?>
 <?php foreach ($package['examples'] as $example): ?>
         <p class="package-example">Example<?= $example['label'] !== '' ? ' (' . e($example['label']) . ')' : '' ?>: <?php if ($example['link']): ?><a href="<?= e($example['link']) ?>"<?= preg_match('#^https?://#', $example['link']) ? ' target="_blank" rel="noopener"' : '' ?>><?= e($example['name']) ?></a><?php else: ?><strong><?= e($example['name']) ?></strong><?php endif; ?></p>
@@ -129,7 +129,7 @@ $shownPackages = array_filter($allPackages, function ($p) use ($activeTag) {
     </div>
   </div>
 
-  <div class="section wrapper m100">
+  <div class="section rates-band">
     <div class="content-grid">
       <div class="half-col">
         <h3>What happens next</h3>

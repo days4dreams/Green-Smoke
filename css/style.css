@@ -4505,31 +4505,51 @@ h3 {
 }
 
 /* ------------------------------------------------------------------
-   Pricing page, round 2 (December 2026)
+   Round 5 (December 2026): Pricing, Services, About and Contact
    ------------------------------------------------------------------ */
 
-/* Abstract brand shapes in the top right of the header */
-.pricing-hero {
+/* Menu a touch smaller again */
+.navigation-link {
+    font-size: 15px
+}
+
+/* One-third / two-thirds columns on the 12-column content-grid */
+.third-col {
+    grid-column: 1 / 5
+}
+
+.two-thirds-col {
+    grid-column: 5 / 13
+}
+
+.full-col {
+    grid-column: 1 / -1
+}
+
+/* The big "gs" icon, in light green, top right of a page header
+   (Pricing and Contact) */
+.gs-icon-hero {
     position: relative
 }
 
-.pricing-hero-art {
+.gs-icon-art {
     position: absolute;
-    top: -20px;
-    right: 0;
-    width: 340px;
-    height: 306px;
-    background: url(../images/pricing-shapes.svg) no-repeat center / contain;
+    top: -40px;
+    right: -20px;
+    width: 400px;
+    height: 300px;
+    background: url(../images/gs-icon-light.svg) no-repeat center / contain;
     pointer-events: none
 }
 
-.pricing-hero > div:not(.pricing-hero-art) {
+.gs-icon-hero > div:not(.gs-icon-art) {
     position: relative;
     z-index: 1
 }
 
-/* "Ways we can work together": heading on the left, a photo that
-   tucks under it, then the list, like the bottom of the Work page */
+/* Pricing, "Ways we can work together": heading and list across two
+   thirds on the left, the photo in the right third with a large serif
+   ampersand over its top left corner */
 .ways-grid {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
@@ -4537,27 +4557,45 @@ h3 {
     width: 100%;
     max-width: 1200px;
     margin-left: auto;
-    margin-right: auto
+    margin-right: auto;
+    align-items: start
 }
 
-.ways-intro {
-    grid-area: 1 / 1 / 2 / 5;
-    position: relative;
-    z-index: 1
-}
-
-.ways-image {
-    grid-area: 1 / 4 / 2 / 8;
-    min-height: 420px;
-    margin-top: 110px;
-    background: url(../images/lauren-cafe.jpg) 50% 35% / cover no-repeat
+.ways-text {
+    grid-column: 1 / 9
 }
 
 .ways-list {
-    grid-area: 1 / 9 / 2 / 13
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-column-gap: 36px;
+    margin-top: 40px
 }
 
-/* "My rates": the whole band is one solid colour */
+.ways-image-wrap {
+    grid-column: 9 / 13;
+    position: relative;
+    margin-top: 40px
+}
+
+.ways-image {
+    min-height: 460px;
+    background: url(../images/lauren-cafe.jpg) 50% 35% / cover no-repeat
+}
+
+.ways-ampersand {
+    position: absolute;
+    z-index: 1;
+    top: -86px;
+    left: -54px;
+    font-family: Playfair Display, serif;
+    font-style: italic;
+    font-size: 180px;
+    line-height: 1;
+    color: var(--pond-moss)
+}
+
+/* "My rates" and "What happens next": the whole band is one solid colour */
 .rates-band {
     background-color: var(--site-cream);
     padding: 90px 5%
@@ -4569,8 +4607,31 @@ h3 {
     margin-right: auto
 }
 
-/* Example projects: headings a size smaller, options and tags */
+.rates-band .rates-panel {
+    background: none;
+    padding: 0
+}
+
+/* Example projects: a full-width rule above each one, smaller serif
+   headings, options and tags */
+.package-rule {
+    margin-top: 40px
+}
+
+.package-rule .divider {
+    background-color: var(--pond-moss);
+    opacity: .5
+}
+
+.half-col.package-name,
+.half-col.package-text,
+.third-col.package-name,
+.two-thirds-col.package-text {
+    margin-top: 0
+}
+
 .package-name h2 {
+    margin-top: 0;
     font-size: 30px;
     line-height: 38px
 }
@@ -4633,39 +4694,117 @@ h3 {
     color: #fff
 }
 
+/* Services and About: a shorter header */
+.hero4-content-wrap {
+    min-height: 640px
+}
+
+/* The newsletter strip: only "Join the newsletter" is underlined */
+.other4-text {
+    text-decoration: none
+}
+
+.other4-text u {
+    text-decoration: underline
+}
+
+/* Services, "So much more than just design": cream band, heading in the
+   left third, the list across the right two thirds */
+.cream-band {
+    background-color: var(--site-cream);
+    padding: 90px 5%
+}
+
+/* About: the strip under the header is mid green, like the homepage */
+.section.wrapper.about-strip {
+    background-color: var(--pond-moss)
+}
+
+.about-strip .notification-content {
+    background-color: var(--pond-moss)
+}
+
+.about-hero-image {
+    background-image: url(../images/lauren-about.jpg);
+    background-position: 50% 30%
+}
+
 @media screen and (max-width: 991px) {
-    .pricing-hero-art {
-        width: 220px;
-        height: 198px;
-        opacity: .5
+    .third-col,
+    .two-thirds-col {
+        grid-column: 1 / -1
+    }
+    .gs-icon-art {
+        width: 260px;
+        height: 200px;
+        opacity: .6
     }
     .ways-grid {
         grid-column-gap: 16px
     }
-    .ways-intro,
-    .ways-list {
-        grid-area: auto / 1 / auto / 13
+    .ways-text {
+        grid-column: 1 / -1
     }
-    .ways-image {
-        grid-area: auto / 1 / auto / 9;
-        margin-top: 20px;
-        margin-bottom: 40px;
-        min-height: 360px
+    .ways-image-wrap {
+        grid-column: 3 / 11;
+        margin-top: 80px;
+        margin-bottom: 20px
     }
-    .rates-band {
+    .rates-band,
+    .cream-band {
         padding: 60px 5%
+    }
+    .hero4-content-wrap {
+        min-height: 0
     }
 }
 
 @media screen and (max-width: 479px) {
-    .pricing-hero-art {
-        display: none
+    .gs-icon-art {
+        width: 180px;
+        height: 140px;
+        top: -20px;
+        right: 0;
+        opacity: .5
     }
-    .ways-image {
-        grid-area: auto / 1 / auto / 13
+    .ways-list {
+        grid-template-columns: 1fr
+    }
+    .ways-image-wrap {
+        grid-column: 2 / -1
+    }
+    .ways-ampersand {
+        font-size: 130px;
+        top: -64px;
+        left: -30px
     }
     .package-name h2 {
         font-size: 26px;
         line-height: 34px
     }
+}
+
+.two-thirds-col > .button-small {
+    display: inline-flex;
+    margin-top: 16px
+}
+
+/* About: keep the smoke behind the header only, under the text */
+.about-hero .hero4-content-wrap {
+    position: relative
+}
+
+.about-hero::before {
+    bottom: 0;
+    top: 0
+}
+
+/* About: a different photo beside the kind words than in the header */
+.about-quote-image {
+    background-image: url(../images/lauren-coffee.jpg);
+    background-position: 50% 30%
+}
+
+.other4-grid > a {
+    text-decoration: none
 }
