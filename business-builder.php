@@ -50,6 +50,11 @@ $mailto = 'mailto:' . $site['email'] . '?cc=' . rawurlencode($builder['email'])
     <div class="content-grid">
       <div class="third-col">
         <h3>How it works</h3>
+        <div class="builder-logos">
+          <img src="/images/business-builder/green-smoke-studio.jpg" alt="Green Smoke Studio logo" width="480" height="480">
+          <span class="builder-ampersand" aria-hidden="true">&amp;</span>
+          <img src="/images/business-builder/ypte.jpg" alt="Your Personal Tax Expert (YPTE) logo" width="480" height="480">
+        </div>
       </div>
       <div class="two-thirds-col">
         <div class="dash-item"><div class="deco-dot"></div><div>
