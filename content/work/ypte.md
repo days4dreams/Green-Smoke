@@ -22,6 +22,12 @@ YPTE is a Chartered Tax Advisor's practice at The Greenhouse in Ponteland, helpi
 
 Your Personal Tax Expert and Your Property Tax Expert share a deep navy and warm gold, friendly serif headings and bold, simple shapes. Tax can feel daunting, so the sites keep things clear, with plain-English services and honest, up-front pricing.
 
+![YPTE brand guideline pages: the cover, overview and logo variations](/images/work/ypte/guide-logos.jpg)
+
+![YPTE brand guideline pages: the curved brand mark as patterns, and the Your Property Tax Expert logo](/images/work/ypte/guide-marks.jpg)
+
+The brand guidelines (still growing) set out primary and secondary logos for each side of the business, and a curved brand mark that works as a corner detail or a bold pattern.
+
 ![The services, pricing and about pages](/images/work/ypte/03-pages.jpg)
 
 ![The About page on a laptop and the tax returns page on a phone](/images/work/ypte/04-about.jpg)

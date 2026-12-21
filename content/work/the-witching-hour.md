@@ -21,6 +21,12 @@ Emma Newrick is a certified infant and child sleep consultant who specialises in
 
 We started with mood boards, then refined a light brand in around nine hours: a hand-lettered script logo, Libre Caslon Display headings and Hanken Grotesk for body text. Midnight blue and soft caramel feel calm, like the quiet hours Emma helps families through, and licensed moth, owl and feather artwork adds a touch of night-time magic.
 
+![Brand guideline pages: the script logo, the wh mark on midnight and sand, and the mark with feathers](/images/work/the-witching-hour/guide-logos.jpg)
+
+![Brand guideline pages for the script typeface and soft, textured patterns](/images/work/the-witching-hour/guide-type.jpg)
+
+Emma's brand guidelines bring it all together, with logo versions for every shape and space, typography and pattern ideas, so everything she makes looks like it belongs.
+
 ![The Witching Hour home, work with me and contact pages](/images/work/the-witching-hour/03-pages.jpg)
 
 ![The About page on a laptop and the homepage on a phone](/images/work/the-witching-hour/04-about.jpg)
