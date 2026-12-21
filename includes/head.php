@@ -8,7 +8,6 @@
  *   $ogImage      Optional. Image for social media shares, e.g. "/images/my-image.jpg"
  *   $ogType       Optional. "article" for Journal posts; otherwise "website"
  *   $schemaExtra  Optional. Extra details for Google about this page (an array, see journal-article.php)
- *   $wfPage       Optional. Webflow page ID, needed by the Webflow animations for now
  */
 require_once __DIR__ . '/config.php';
 
@@ -48,7 +47,7 @@ if (!empty($site['opening_hours'])) {
 $schema = ['@context' => 'https://schema.org', '@graph' => array_merge([$business], $schemaExtra ?? [])];
 ?>
 <!DOCTYPE html>
-<html lang="en-GB"<?php if (!empty($wfPage)): ?> data-wf-page="<?= e($wfPage) ?>" data-wf-site="663f659b3bb82a36e38d26f1"<?php endif; ?>>
+<html lang="en-GB">
 <head>
   <meta charset="utf-8">
   <title><?= e($fullTitle) ?></title>
@@ -65,9 +64,8 @@ $schema = ['@context' => 'https://schema.org', '@graph' => array_merge([$busines
   <meta name="twitter:title" content="<?= e($fullTitle) ?>">
   <meta name="twitter:description" content="<?= e($description) ?>">
   <meta name="twitter:image" content="<?= e($shareImage) ?>">
-  <link href="/css/webflow.css?v=<?= filemtime(__DIR__ . '/../css/webflow.css') ?>" rel="stylesheet" type="text/css">
+  <link href="/css/base.css?v=<?= filemtime(__DIR__ . '/../css/base.css') ?>" rel="stylesheet" type="text/css">
   <link href="/css/style.css?v=<?= filemtime(__DIR__ . '/../css/style.css') ?>" rel="stylesheet" type="text/css">
-  <script>!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script>
   <link href="/images/favicon.ico" rel="shortcut icon" type="image/x-icon">
   <link href="/images/webclip.png" rel="apple-touch-icon">
   <script type="application/ld+json"><?= json_encode($schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_PRETTY_PRINT) ?></script>

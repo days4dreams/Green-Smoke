@@ -169,6 +169,6 @@ The address, email, company number and social links live in
 | `content/` | Journal posts and Work projects (one file each) |
 | `includes/` | Shared page parts and settings |
 | `templates/` | Layouts for Journal pages and Work cards |
-| `css/`, `js/`, `fonts/`, `images/` | Styles, scripts, fonts and images |
+| `css/`, `js/`, `fonts/`, `images/` | Styles (`base.css` for basics, `style.css` for the design), the menu script `js/site.js`, fonts and images |
 | `dev/` | Tools and checks, not uploaded to the live site |
 | `.github/workflows/` | The automatic publishing set-up |

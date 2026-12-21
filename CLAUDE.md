@@ -47,6 +47,7 @@ content files, text styles, images and publishing.
   (plus `/case-studies`); only display names changed.
 - Work cards link out to Behance, unless the project has its own page (the
   first was Staying Season, December 2026).
-- Webflow clean-up (scripts, `w-` classes) comes before the design refresh.
+- Webflow code is gone (December 2026): no jQuery or Webflow runtime, no `w-`
+  classes or `w-node-` IDs. The only script is `js/site.js` (phone menu).
 - Brand fonts (Minion Pro, Gill Sans) need Adobe Fonts or web licences; not
   available now.

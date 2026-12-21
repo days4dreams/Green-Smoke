@@ -12,54 +12,54 @@ foreach (journal_posts() as $p) {
 ?>
   <div class="wrapper m0-100">
     <div class="hero-with-background-wrap hero2-wrap">
-      <div class="w-layout-grid hero2-grid">
-        <div id="w-node-b57a745b-9d24-e8be-e6f9-e49ad3fddd1b-e38d26fc" class="hero2-content">
+      <div class="layout-grid hero2-grid">
+        <div class="home-hero-content hero2-content">
           <div class="hero-title">
             <h1>Your business deserves to look as <span class="text-span">good</span> as it actually is.</h1>
             <h5>Meet Green Smoke Studio: your own handy designer in Ponteland, for websites, brands, print and digital.</h5>
           </div>
-          <a href="<?= $latest ? e($latest['url']) : '/the-journal' ?>" class="hero-latest w-inline-block">
+          <a href="<?= $latest ? e($latest['url']) : '/the-journal' ?>" class="hero-latest inline-block">
             <div class="hero2-image-collection"></div>
             <div>
               <h5>The Journal</h5>
               <div class="text-block-12"><?= $latest ? e($latest['title']) : 'A place to share good news stories, updates from the studio and helpful advice on design and web topics.' ?></div>
             </div>
           </a>
-          <a href="/the-journal" data-w-id="b57a745b-9d24-e8be-e6f9-e49ad3fddd2e" class="button-large hero3-button w-inline-block">
+          <a href="/the-journal" class="button-large hero3-button inline-block">
             <div class="text-block-5">Browse articles from The Journal</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
           </a>
         </div>
-        <div id="w-node-b57a745b-9d24-e8be-e6f9-e49ad3fddd32-e38d26fc" class="hero-image">
-          <a href="/services" class="hero-link-wrap w-inline-block">
+        <div class="home-hero-image-col hero-image">
+          <a href="/services" class="hero-link-wrap inline-block">
             <div class="hero2-product-name">Explore services</div><img src="/images/arrow-dark2x.svg" alt="" class="button-arrow">
           </a>
         </div>
       </div>
-      <div class="w-layout-grid hero2-background">
-        <div id="w-node-b57a745b-9d24-e8be-e6f9-e49ad3fddd38-e38d26fc" class="hero2-image"></div>
+      <div class="layout-grid hero2-background">
+        <div class="home-hero-image hero2-image"></div>
       </div>
     </div>
   </div>
   <div class="section wrapper m100">
     <div class="content-grid">
-      <div id="w-node-_63fc4bd2-b787-ab35-1a25-d998b760308c-e38d26fc" class="content16-left-column">
+      <div class="home-intro-left content16-left-column">
         <div class="content16-headline-wrap">
           <h6>Two decades of design experience</h6>
           <h2>The helpful designer, and <span class="text-span">so much more</span> than just design.</h2>
         </div>
-        <a href="/work" data-w-id="63fc4bd2-b787-ab35-1a25-d998b7603093" class="button-small w-inline-block">
+        <a href="/work" class="button-small inline-block">
           <div class="button-h6">View recent work</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
         </a>
       </div>
-    <p id="w-node-_63fc4bd2-b787-ab35-1a25-d998b7603097-e38d26fc">Whether you’re starting out, refreshing your brand or have a website to sort, I’m here to help. I design and build, and I’ll guide you through the bits around it too: domains, email, booking systems and Google listings.<br><br>There’s no such thing as a silly question. Ask me anything, and I’ll explain it in plain English.</p>
+    <p class="home-intro-right">Whether you’re starting out, refreshing your brand or have a website to sort, I’m here to help. I design and build, and I’ll guide you through the bits around it too: domains, email, booking systems and Google listings.<br><br>There’s no such thing as a silly question. Ask me anything, and I’ll explain it in plain English.</p>
     </div>
   </div>
   <div class="section wrapper m100">
     <div class="content-grid">
-      <div id="w-node-_77bbd182-468a-7062-eb51-db8b3926698c-e38d26fc" class="content19-sticky-wrap">
+      <div class="whatido-image-area content19-sticky-wrap">
         <div class="content19-image"></div>
       </div>
-      <div id="w-node-_77bbd182-468a-7062-eb51-db8b3926698e-e38d26fc">
+      <div class="whatido-list-area">
         <div class="content19-items-wrap">
           <div class="content19-headline-wrap">
             <h3>What I do</h3>
@@ -100,19 +100,19 @@ foreach (journal_posts() as $p) {
             </div>
           </div>
         </div>
-        <a href="/services" data-w-id="77bbd182-468a-7062-eb51-db8b392669c1" class="button-small w-inline-block">
+        <a href="/services" class="button-small inline-block">
           <div class="button-h6">Explore services</div><img src="/images/arrow-light2x.svg" alt="" class="button-arrow">
         </a>
         <p class="pricing-teaser">Pay for what you need: a one-off project, ongoing support or just an hour of my time.</p>
-        <a href="/pricing" class="button-text w-inline-block">
+        <a href="/pricing" class="button-text inline-block">
           <div class="button-label">See pricing</div><img src="/images/arrow-dark2x.svg" alt="" class="button-arrow">
         </a>
       </div>
     </div>
   </div>
   <div class="section wrapper m100">
-    <div class="w-layout-grid content-grid">
-      <div id="w-node-_4a2cdaf8-cedc-8e5b-f623-3241689f6ac9-e38d26fc" class="content-headline-wrap">
+    <div class="layout-grid content-grid">
+      <div class="transform-headline content-headline-wrap">
         <h3>The right design can transform any business.</h3>
       </div>
     </div>
@@ -137,11 +137,11 @@ foreach ($gallery as [$file, $alt, $shape]):
     </div>
   </div>
   <div class="section reviews-band">
-    <div class="w-layout-grid content-grid">
-      <div id="w-node-_4a2cdaf8-cedc-8e5b-f623-3241689f6ad0-e38d26fc" class="content-product-name-wrap">
+    <div class="layout-grid content-grid">
+      <div class="reviews-heading-area content-product-name-wrap">
         <h2>Kind words from recent clients.</h2>
       </div>
-      <div id="w-node-_4a2cdaf8-cedc-8e5b-f623-3241689f6ad3-e38d26fc">
+      <div class="reviews-list-area">
         <h4>“Lauren gave so much helpful advice along the way and <em>totally took the stress away</em>. Nothing was never too much bother.” </h4>
         <p>Martha Waterton – <a href="https://www.google.com/search?q=green+smoke+studio&amp;oq=green+smoke+studio&amp;gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7Mg0IARAAGIYDGIAEGIoFMg0IAhAAGIYDGIAEGIoFMg0IAxAAGIYDGIAEGIoFMgYIBBBFGEEyBggFEEUYPDIGCAYQRRhBMgYIBxBFGEHSAQg2OTAyajBqN6gCALACAA&amp;sourceid=chrome&amp;ie=UTF-8#" target="_blank"><em class="italic-text">Google Reviews</em></a></p>
           <h4>“Lauren has the rare ability to make everyone around her better. Lauren is a true master of her UX craft.”</h4><p>David Keats-Croft – </em>
