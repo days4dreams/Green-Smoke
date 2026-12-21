@@ -8,10 +8,10 @@ option_1_details: 1 week · £1,100
 option_2: Larger websites
 option_2_details: 10–14 days · from £2,200
 example: The Witching Hour
-example_link:
+example_link: /work/the-witching-hour
 example_label: smaller
 example_2: Ponteland Runners
-example_2_link:
+example_2_link: /work/ponteland-runners
 example_2_label: larger
 draft: false
 ---

@@ -2896,6 +2896,25 @@ then
     line-height: 26px
 }
 
+/* Optional "Project scope" list on a project page (scope: in the content file) */
+.project-scope {
+    flex-basis: 100%
+}
+
+.project-scope ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    columns: 2;
+    column-gap: 48px
+}
+
+@media screen and (max-width: 479px) {
+    .project-scope ul {
+        columns: 1
+    }
+}
+
 .project-body,
 .project-footer {
     width: 100%;
