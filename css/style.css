@@ -4152,3 +4152,43 @@ body {
         margin-top: 24px
     }
 }
+
+/* Business builder: the two logos side by side, joined by a large ampersand */
+.builder-logos {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    width: max-content;
+    max-width: 100%;
+    margin: 32px 0 40px
+}
+
+.builder-logos img {
+    display: block;
+    width: 140px;
+    height: auto
+}
+
+.builder-ampersand {
+    position: absolute;
+    z-index: 1;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -4%);
+    font-family: 'Playfair Display', serif /* the same ampersand as on Pricing */;
+    font-size: 120px;
+    line-height: 1;
+    color: var(--stone-ground);
+    pointer-events: none
+}
+
+@media screen and (max-width: 479px) {
+    .builder-logos img {
+        width: 120px
+    }
+
+    .builder-ampersand {
+        font-size: 104px
+    }
+}
