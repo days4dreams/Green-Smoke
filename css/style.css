@@ -4930,3 +4930,59 @@ body {
 .wrapper:has(.gs-icon-hero) {
     overflow: clip
 }
+
+/* Homepage: a "brick" gallery of work under "The right design can
+   transform any business". Rows alternate wide | tall, then tall | wide,
+   at slightly different heights. Edit the list in index.php. */
+.work-gallery {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: 440px;
+    grid-auto-flow: dense;
+    gap: 16px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 48px auto 0
+}
+
+.work-gallery-item {
+    overflow: hidden;
+    background-color: var(--site-cream)
+}
+
+.work-gallery-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s ease
+}
+
+.work-gallery-item:hover img {
+    transform: scale(1.03)
+}
+
+/* Rows 1 and 3: wide on the left, tall on the right */
+.work-gallery-item:nth-child(4n+1) { grid-column: 1 / 8 }
+.work-gallery-item:nth-child(4n+2) { grid-column: 8 / 13 }
+/* Rows 2 and 4: tall on the left, wide on the right */
+.work-gallery-item:nth-child(4n+3) { grid-column: 6 / 13 }
+.work-gallery-item:nth-child(4n+4) { grid-column: 1 / 6 }
+
+@media screen and (max-width: 767px) {
+    .work-gallery {
+        grid-template-columns: 1fr 1fr;
+        grid-auto-rows: auto;
+        gap: 10px;
+        margin-top: 30px
+    }
+    .work-gallery-item:nth-child(n) {
+        grid-column: auto
+    }
+    .work-gallery-item.is-wide {
+        grid-column: 1 / -1
+    }
+    .work-gallery-item img {
+        height: auto
+    }
+}
