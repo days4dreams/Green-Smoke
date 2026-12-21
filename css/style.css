@@ -4503,3 +4503,169 @@ h3 {
     opacity: 1;
     color: #18181d
 }
+
+/* ------------------------------------------------------------------
+   Pricing page, round 2 (December 2026)
+   ------------------------------------------------------------------ */
+
+/* Abstract brand shapes in the top right of the header */
+.pricing-hero {
+    position: relative
+}
+
+.pricing-hero-art {
+    position: absolute;
+    top: -20px;
+    right: 0;
+    width: 340px;
+    height: 306px;
+    background: url(../images/pricing-shapes.svg) no-repeat center / contain;
+    pointer-events: none
+}
+
+.pricing-hero > div:not(.pricing-hero-art) {
+    position: relative;
+    z-index: 1
+}
+
+/* "Ways we can work together": heading on the left, a photo that
+   tucks under it, then the list, like the bottom of the Work page */
+.ways-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-column-gap: 36px;
+    width: 100%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto
+}
+
+.ways-intro {
+    grid-area: 1 / 1 / 2 / 5;
+    position: relative;
+    z-index: 1
+}
+
+.ways-image {
+    grid-area: 1 / 4 / 2 / 8;
+    min-height: 420px;
+    margin-top: 110px;
+    background: url(../images/lauren-cafe.jpg) 50% 35% / cover no-repeat
+}
+
+.ways-list {
+    grid-area: 1 / 9 / 2 / 13
+}
+
+/* "My rates": the whole band is one solid colour */
+.rates-band {
+    background-color: var(--site-cream);
+    padding: 90px 5%
+}
+
+.rates-band .content-grid {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto
+}
+
+/* Example projects: headings a size smaller, options and tags */
+.package-name h2 {
+    font-size: 30px;
+    line-height: 38px
+}
+
+.package-option {
+    margin-bottom: 4px
+}
+
+.package-option-name {
+    font-family: Playfair Display, serif;
+    font-size: 19px;
+    color: #18181d;
+    margin-right: 6px
+}
+
+.package-option .package-details {
+    display: inline
+}
+
+.package-tags {
+    margin-top: 14px;
+    font-size: 11px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--pond-moss)
+}
+
+.package-example a,
+.package-example strong {
+    font-weight: 600
+}
+
+.package-example-note {
+    font-style: italic;
+    margin-top: -6px
+}
+
+.package-filters {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 30px
+}
+
+.package-filter {
+    font-size: 11px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #18181d;
+    border: 1px solid rgba(24, 24, 29, .15);
+    padding: 8px 16px
+}
+
+.package-filter:hover,
+.package-filter.is-active {
+    background-color: var(--cut-grass);
+    border-color: var(--cut-grass);
+    color: #fff
+}
+
+@media screen and (max-width: 991px) {
+    .pricing-hero-art {
+        width: 220px;
+        height: 198px;
+        opacity: .5
+    }
+    .ways-grid {
+        grid-column-gap: 16px
+    }
+    .ways-intro,
+    .ways-list {
+        grid-area: auto / 1 / auto / 13
+    }
+    .ways-image {
+        grid-area: auto / 1 / auto / 9;
+        margin-top: 20px;
+        margin-bottom: 40px;
+        min-height: 360px
+    }
+    .rates-band {
+        padding: 60px 5%
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .pricing-hero-art {
+        display: none
+    }
+    .ways-image {
+        grid-area: auto / 1 / auto / 13
+    }
+    .package-name h2 {
+        font-size: 26px;
+        line-height: 34px
+    }
+}
