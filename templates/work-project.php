@@ -3,14 +3,13 @@
 $title = $project['title'];
 $description = $project['summary'];
 $ogImage = $project['image'] ?: null;
-$wfPage = '6641f6461590de74e874a22d'; // same layout as a Journal article
 require __DIR__ . '/../includes/head.php';
 $websites = array_filter(array_map('trim', explode(',', (string) $project['website'])));
 ?>
   <div class="wrapper m100-50">
     <div class="section">
-      <div class="w-layout-grid headline-grid">
-        <div id="w-node-e7eaa082-df6d-6ff2-6a13-fda244d5bb5c-e874a22d">
+      <div class="layout-grid headline-grid">
+        <div class="article-header">
           <a href="/work#projects" class="button-text">
             <div class="button-label">Work</div><img src="/images/arrow-dark2x.svg" alt="" class="button-arrow"><div class="second-button-label"><?= e($project['title']) ?></div>
           </a>

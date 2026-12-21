@@ -1,0 +1,335 @@
+/* Base styles: the small part of Webflow's old stylesheet this site still uses
+   (box sizing, image defaults, the form and the navigation bar). */
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box
+}
+
+html {
+    height: 100%
+}
+
+body {
+    min-height: 100%;
+    margin-bottom: 10px;
+    font-family: Open Sans, sans-serif;
+    font-size: 18px;
+    font-weight: 200;
+    line-height: 24px
+}
+
+body.p {
+    min-height: 100%;
+    opacity: .7;
+    color: var(--18181d);
+    margin-bottom: 10px;
+    font-family: Open Sans, sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 24px
+}
+
+img {
+    max-width: 100%;
+    vertical-align: middle;
+    display: inline-block
+}
+
+.inline-block {
+    max-width: 100%;
+    display: inline-block
+}
+
+.form-button {
+    display: inline-block;
+    padding: 9px 15px;
+    background-color: #3898EC;
+    color: #fff;
+    border: 0;
+    line-height: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 0
+}
+
+input.form-button {
+    -webkit-appearance: button
+}
+
+fieldset {
+    padding: 0;
+    margin: 0;
+    border: 0
+}
+
+button,
+[type='button'],
+[type='reset'] {
+    border: 0;
+    cursor: pointer;
+    -webkit-appearance: button
+}
+
+.form-block {
+    margin: 0 0 15px
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 700
+}
+
+.form-input {
+    display: block;
+    width: 100%;
+    height: 38px;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #333;
+    vertical-align: middle;
+    background-color: #fff;
+    border: 1px solid #ccc
+}
+
+.form-input:-moz-placeholder {
+    color: #999
+}
+
+.form-input::-moz-placeholder {
+    color: #999;
+    opacity: 1
+}
+
+.form-input::-webkit-input-placeholder {
+    color: #999
+}
+
+.form-input:focus {
+    border-color: #3898EC;
+    outline: 0
+}
+
+.form-input[disabled],
+.form-input[readonly],
+fieldset[disabled] .form-input {
+    cursor: not-allowed
+}
+
+.form-input[readonly] {
+    background-color: #eee
+}
+
+textarea.form-input {
+    height: auto
+}
+
+@media screen and (max-width: 767px) {
+    .nav-brand {
+        padding-left: 10px
+    }
+}
+
+.rich-text:before,
+.rich-text:after {
+    content: " ";
+    display: table;
+    grid-column-start: 1;
+    grid-row-start: 1;
+    grid-column-end: 2;
+    grid-row-end: 2
+}
+
+.rich-text:after {
+    clear: both
+}
+
+.rich-text[contenteditable="true"]:before,
+.rich-text[contenteditable="true"]:after {
+    white-space: initial
+}
+
+.rich-text ol,
+.rich-text ul {
+    overflow: hidden
+}
+
+.rich-text figure[data-rt-type="video"]>div:after {
+    content: '';
+    position: absolute;
+    display: none;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0
+}
+
+.rich-text figure {
+    position: relative;
+    max-width: 60%
+}
+
+.rich-text figure>div:before {
+    cursor: default !important
+}
+
+.rich-text figure img {
+    width: 100%
+}
+
+.rich-text figure div {
+    font-size: 0;
+    color: transparent
+}
+
+.rich-text figure[data-rt-type="image"] {
+    display: table
+}
+
+.rich-text figure[data-rt-type="image"]>div {
+    display: inline-block
+}
+
+.rich-text figure[data-rt-type="image"]>figcaption {
+    display: table-caption;
+    caption-side: bottom
+}
+
+.rich-text figure[data-rt-type="video"] {
+    width: 60%;
+    height: 0
+}
+
+.rich-text figure[data-rt-type="video"] iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%
+}
+
+.rich-text figure[data-rt-type="video"]>div {
+    width: 100%
+}
+
+.site-nav {
+    position: relative;
+    background: #ddd;
+    z-index: 1000
+}
+
+.site-nav:before,
+.site-nav:after {
+    content: " ";
+    display: table;
+    grid-column-start: 1;
+    grid-row-start: 1;
+    grid-column-end: 2;
+    grid-row-end: 2
+}
+
+.site-nav:after {
+    clear: both
+}
+
+.nav-brand {
+    position: relative;
+    float: left;
+    text-decoration: none;
+    color: #333
+}
+
+.nav-link {
+    position: relative;
+    display: inline-block;
+    vertical-align: top;
+    text-decoration: none;
+    color: #222;
+    padding: 20px;
+    text-align: left;
+    margin-left: auto;
+    margin-right: auto
+}
+
+.nav-link.is-current {
+    color: #0082f3
+}
+
+.nav-menu {
+    position: relative;
+    float: right
+}
+
+.nav-button {
+    position: relative;
+    float: right;
+    padding: 18px;
+    font-size: 24px;
+    display: none;
+    cursor: pointer;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    tap-highlight-color: rgba(0, 0, 0, 0);
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none
+}
+
+.nav-button:focus {
+    outline: 0
+}
+
+.nav-button.is-open {
+    background-color: #C8C8C8;
+    color: #fff
+}
+
+@media screen and (max-width: 991px) {
+    .site-nav .nav-menu {
+        display: none
+    }
+
+    .site-nav .nav-button {
+        display: block
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .nav-brand {
+        padding-left: 10px
+    }
+}
+
+
+/* Phone and tablet menu, opened by js/site.js. It drops down under the
+   header bar, full width, just as the old Webflow menu did. */
+@media screen and (max-width: 991px) {
+    .site-nav.is-open .nav-menu {
+        display: block;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        float: none
+    }
+
+    .site-nav.is-open .nav-link {
+        display: block
+    }
+}
+
+/* Keyboard users still see where they are on the menu button. */
+.nav-button:focus-visible {
+    outline: 2px solid currentColor
+}
+
+/* Glide down the page to the newsletter form, as Webflow used to,
+   unless someone has asked their device for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth
+    }
+}
