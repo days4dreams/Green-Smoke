@@ -55,6 +55,15 @@
     size-adjust: 108%;
 }
 
+.layout-grid {
+    grid-row-gap: 16px;
+    grid-column-gap: 16px;
+    grid-template-rows: auto;
+    grid-template-columns: 1fr 1fr;
+    grid-auto-columns: 1fr;
+    display: grid
+}
+
 .support-grid {
     grid-row-gap: 2px;
     grid-column-gap: 2px;
