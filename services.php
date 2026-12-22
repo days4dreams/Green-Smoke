@@ -115,8 +115,10 @@ require __DIR__ . '/includes/head.php';
         <h2><?= builder_headline() ?></h2>
         <?= builder_logos() ?>
       </div>
-      <div class="half-col">
-        <p><?= builder_intro() ?></p>
+      <div class="half-col builder-band-text">
+<?php foreach (builder_intro(true) as $paragraph): ?>
+        <p><?= $paragraph ?></p>
+<?php endforeach; ?>
         <a href="/business-builder" class="button-text inline-block">
           <div class="button-label">Explore business builder packages</div><img src="/images/arrow-dark2x.svg" alt="" class="button-arrow">
         </a>
