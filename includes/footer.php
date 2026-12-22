@@ -22,14 +22,16 @@
     </div>
     <div class="layout-grid footer-links-grid"><img src="/images/GreenSmokeStudio_WebLogo.png" loading="lazy" alt="<?= e($site['name']) ?>" class="footer-logo image">
         <div class="footer-links-main footer-links-column">
+        <a href="/" class="footer-link">Home</a>
         <a href="/work" class="footer-link">Work</a>
         <a href="/services" class="footer-link">Services</a>
         <a href="/pricing" class="footer-link">Pricing</a>
         <a href="/about" class="footer-link">About</a>
-        <a href="/contact" class="footer-link">Contact</a>
         </div>
         <div class="footer-links-more footer-links-column">
+        <a href="/business-builder" class="footer-link">Business builder</a>
         <a href="/the-journal" class="footer-link">The Journal</a>
+        <a href="/contact" class="footer-link">Contact</a>
         <a href="/privacy-policy" class="footer-link">Privacy Policy</a>
         <a href="/terms" class="footer-link">Terms</a>
         </div>

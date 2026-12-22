@@ -8,6 +8,7 @@ $title = 'Business builder packages: brand, website, tax and accounts';
 $description = 'Start your business with a brand or website from Green Smoke Studio, plus company set-up and monthly tax and accounts from YPTE, both in Ponteland.';
 require __DIR__ . '/includes/head.php';
 require_once __DIR__ . '/includes/content.php';
+require_once __DIR__ . '/includes/business-builder-parts.php';
 
 $builder = $site['business_builder'];
 
@@ -39,8 +40,8 @@ $mailto = 'mailto:' . $site['email'] . '?cc=' . rawurlencode($builder['email'])
         <div class="gs-icon-art" aria-hidden="true"></div>
         <div class="page-intro">
           <p class="label">Business builder packages</p>
-          <h1>Your brand, website <em>and</em> accounts, sorted together.</h1>
-          <h5>Starting a business means connecting lots of dots at once. Business builder packages pair a brand, website or design project from me with accounts services: company set-up, monthly tax, payroll or simply accounts from <a href="https://www.yourpersonaltaxexpert.co.uk/" target="_blank" rel="noopener">Your Personal Tax Expert (YPTE)</a>, a Chartered Tax Advisor’s practice also in Ponteland.</h5>
+          <h1><?= builder_headline() ?></h1>
+          <h5><?= builder_intro() ?></h5>
         </div>
       </div>
     </div>
@@ -50,11 +51,7 @@ $mailto = 'mailto:' . $site['email'] . '?cc=' . rawurlencode($builder['email'])
     <div class="content-grid">
       <div class="third-col">
         <h3>How it works</h3>
-        <div class="builder-logos">
-          <img src="/images/business-builder/green-smoke-studio.jpg" alt="Green Smoke Studio logo" width="480" height="480">
-          <span class="builder-ampersand" aria-hidden="true">&amp;</span>
-          <img src="/images/business-builder/ypte.jpg" alt="Your Personal Tax Expert (YPTE) logo" width="480" height="480">
-        </div>
+        <?= builder_logos() ?>
       </div>
       <div class="two-thirds-col">
         <div class="dash-item"><div class="deco-dot"></div><div>

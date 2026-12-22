@@ -4192,3 +4192,10 @@ body {
         font-size: 104px
     }
 }
+
+/* Services: the business builder text sits in the middle of its column on desktop */
+@media screen and (min-width: 992px) {
+    .builder-band-text {
+        align-self: center
+    }
+}
