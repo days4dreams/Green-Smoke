@@ -107,4 +107,20 @@ require __DIR__ . '/includes/head.php';
       </div>
     </div>
   </div>
+  <?php require_once __DIR__ . '/includes/business-builder-parts.php'; ?>
+  <div class="section rates-band builder-band">
+    <div class="content-grid">
+      <div class="half-col">
+        <p class="label">Business builder packages</p>
+        <h2><?= builder_headline() ?></h2>
+        <?= builder_logos() ?>
+      </div>
+      <div class="half-col">
+        <p><?= builder_intro() ?></p>
+        <a href="/business-builder" class="button-text inline-block">
+          <div class="button-label">Explore business builder packages</div><img src="/images/arrow-dark2x.svg" alt="" class="button-arrow">
+        </a>
+      </div>
+    </div>
+  </div>
 <?php include __DIR__ . '/includes/footer.php'; ?>
