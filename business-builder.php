@@ -77,7 +77,7 @@ $mailto = 'mailto:' . $site['email'] . '?cc=' . rawurlencode($builder['email'])
     <div class="content-grid">
       <div class="third-col">
         <h3>1. Design requirements</h3>
-        <p>Design and development, from me, Green Smoke Studio. Choose a <?= e($site['rates']['deposit']) ?>% deposit or split the project cost with a monthly payment plan.</p>
+        <p>Design and development, from me, Green Smoke Studio. Choose a <?= e($site['rates']['deposit']) ?>% deposit, a monthly payment plan, or add it to your YPTE plan as one monthly payment.</p>
       </div>
 <?php foreach ($design as $package): ?>
       <div class="full-col package-rule"><div class="divider"></div></div>
@@ -107,7 +107,7 @@ $mailto = 'mailto:' . $site['email'] . '?cc=' . rawurlencode($builder['email'])
     <div class="content-grid">
       <div class="third-col">
         <h3>2. Your accounting plan</h3>
-        <p>With support from a dedicated Tax Advisor at YPTE, paid monthly to them on a 12-month term. Extras like Director and Shareholder Tax Returns can be added. <a href="<?= e($builder['plans_url']) ?>" target="_blank" rel="noopener">See every plan in full</a>.</p>
+        <p>With support from a dedicated Tax Advisor at YPTE, paid monthly on a 12-month term, together with your design work if you choose both. Extras like Director and Shareholder Tax Returns can be added. <a href="<?= e($builder['plans_url']) ?>" target="_blank" rel="noopener">See every plan in full</a>.</p>
       </div>
 <?php foreach ($builder['plans'] as $plan): ?>
       <div class="full-col package-rule"><div class="divider"></div></div>
