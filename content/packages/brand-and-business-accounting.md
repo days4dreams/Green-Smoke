@@ -1,5 +1,5 @@
 ---
-title: Business accounting and design or development
+title: Business accounting & design or development
 # Lower numbers appear first on the Pricing page
 order: 7
 tags: Brand, Web, Start-up
