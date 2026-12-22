@@ -11,8 +11,8 @@ if (isset($_GET['slug'])) {
     return;
 }
 
-$title = 'Work';
-$description = 'Selected branding, print, digital and web design projects by Green Smoke Studio, an independent design studio in Ponteland, Northumberland.';
+$title = 'Design and web projects';
+$description = 'Websites, branding, print and digital design for businesses in Ponteland, Northumberland and beyond, by Green Smoke Studio.';
 require __DIR__ . '/includes/head.php';
 require_once __DIR__ . '/includes/content.php';
 
@@ -47,7 +47,7 @@ $tagsInUse = array_filter($workTags, function ($tag) use ($usedTags) {
 </div>
   <div class="section wrapper m100">
     <div class="layout-grid content-grid">
-      <div class="work-intro-left"><h1>A hop, skip and jump through the world of design.</h1></div>
+      <div class="work-intro-left"><h2 class="heading-large">A hop, skip and jump through the world of design.</h2></div>
       <div class="work-intro-right content22-content-wrap">
         <div class="content22-text-wrap">
           <p>After studying Graphic Design at Northumbria University, my first role took me to the wonderful Northern Print studios in Newcastle&#x27;s Ouseburn. After a hop to publishing house Living North, a skip to web design and development with SaaS provider Sage and rather large jump into freelance and two years in New Zealand, it&#x27;s safe to say I&#x27;ve worked my way around the (design) world. It&#x27;s provided a well rounded, insightful look into a variety of businesses, cultures and contracts.</p>

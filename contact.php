@@ -1,5 +1,5 @@
 <?php
-$title = 'Contact';
+$title = 'Contact a designer in Ponteland, Northumberland';
 $description = 'Get in touch with Green Smoke Studio, an independent design studio in Ponteland, Northumberland. Local to the North East? Let\'s meet for a coffee.';
 require __DIR__ . '/includes/head.php';
 ?>

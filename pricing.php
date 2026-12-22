@@ -1,6 +1,6 @@
 <?php
-$title = 'Pricing';
-$description = 'How to work with Green Smoke Studio in Ponteland: one-off projects, ongoing in-house design or an hour of help. £45 an hour, with day and week caps, and real example projects.';
+$title = 'Pricing for web design and branding';
+$description = 'Ways to work with Green Smoke Studio in Ponteland: one-off projects, an in-house designer or a Power Hour. £45 an hour, with day and week caps.';
 require __DIR__ . '/includes/head.php';
 require_once __DIR__ . '/includes/content.php';
 

@@ -4189,3 +4189,9 @@ input:focus-visible {
     letter-spacing: .12em;
     font-size: 11px
 }
+
+/* A second-level heading that looks like a page title (e.g. the Work page intro) */
+.heading-large {
+    font-size: 44px;
+    line-height: 52px
+}

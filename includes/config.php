@@ -28,6 +28,10 @@ $site = [
         'week'     => 1100,  // up to 30 hours
         'deposit'  => 30,    // per cent, to get started
     ],
+    // Places you work, for Google's business details (see includes/head.php).
+    'area_served' => ['Ponteland', 'Darras Hall', 'Northumberland', 'Newcastle upon Tyne'],
+    // Opening hours for Google, e.g. ['Mo-Fr 09:00-15:00']. Leave empty to show none.
+    'opening_hours' => [],
     // Image shown when a page is shared on social media, unless the page sets its own.
     'default_image'  => '/images/green-field-smoke-p-1600.jpg',
 ];
