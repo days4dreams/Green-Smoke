@@ -60,7 +60,7 @@ $mailto = 'mailto:' . $site['email'] . '?cc=' . rawurlencode($builder['email'])
         </div></div>
         <div class="dash-item"><div class="deco-dot"></div><div>
           <h6>2. Choose your accounts plan</h6>
-          <p>A monthly tax and accounts plan from YPTE can cover the basics for sole traders who need to comply with Making Tax Digital (MTD), all the way up to larger businesses, filing VAT, running payroll and more. <a href="https://www.yourpersonaltaxexpert.co.uk/" target="_blank" rel="noopener">YPTE</a> can register your new company at Companies House, offer a registered office, or be a helpful advisor as you weigh up the pros and cons of sole trader versus limited company.</p>
+          <p>A monthly tax and accounts plan from YPTE can cover the basics for sole traders who need to comply with Making Tax Digital (MTD), all the way up to larger businesses, filing VAT, running payroll and more. <a href="<?= e($builder['page_url']) ?>" target="_blank" rel="noopener">YPTE</a> can register your new company at Companies House, offer a registered office, or be a helpful advisor as you weigh up the pros and cons of sole trader versus limited company.</p>
         </div></div>
         <div class="dash-item"><div class="deco-dot"></div><div>
           <h6>3. We work together</h6>
