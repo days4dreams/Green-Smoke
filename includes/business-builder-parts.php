@@ -18,7 +18,7 @@ function builder_headline()
 function builder_intro($split = false)
 {
     $first = 'Starting a business means connecting lots of dots at once.';
-    $rest = 'Business builder packages pair a brand, website or design project from me with accounts services: company set-up, monthly tax, payroll or simply accounts from <a href="https://www.yourpersonaltaxexpert.co.uk/" target="_blank" rel="noopener">Your Personal Tax Expert (YPTE)</a>, a Chartered Tax Advisor’s practice also in Ponteland.';
+    $rest = 'Business builder packages pair a brand, website or design project from me with accounts services: company set-up, monthly tax, payroll or simply accounts from <a href="https://www.yourpersonaltaxexpert.co.uk/services/business-builder" target="_blank" rel="noopener">Your Personal Tax Expert (YPTE)</a>, a Chartered Tax Advisor’s practice also in Ponteland.';
     return $split ? [$first, $rest] : $first . ' ' . $rest;
 }
 

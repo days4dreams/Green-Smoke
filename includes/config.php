@@ -34,6 +34,8 @@ $site = [
     'business_builder' => [
         'email' => 'david@yourpersonaltaxexpert.co.uk',
         'plans_url' => 'https://www.yourpersonaltaxexpert.co.uk/services/plans',
+        // YPTE's own Business builder page (live December 2026).
+        'page_url' => 'https://www.yourpersonaltaxexpert.co.uk/services/business-builder',
         'plans' => [
             ['name' => 'Plan *Zero*', 'price' => '£60 a month',
              'text' => 'Perfect for self-employed people and sole traders, a simple monthly plan keeps your regular accounts and year end in check, to meet Making Tax Digital requirements. YPTE will help you set up your affairs and manage your business.'],
